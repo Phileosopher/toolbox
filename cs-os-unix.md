@@ -25,6 +25,10 @@ System info:
 Arch-based distro:  
 [Kiro](https://kiroproject.be/)
 
+chmod calculator/generator:  
+[Chmod Calculator☁](https://chmod-calculator.com/),
+[Chmod Calculator☁](https://chmodcommand.com/)
+
 Htop and processes:  
 [htop explained](https://peteris.rocks/blog/htop/)
 

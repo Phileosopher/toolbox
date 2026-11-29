@@ -27,6 +27,9 @@ Sound effects:
 [Videvo's Royalty Free Sound Effects](https://www.videvo.net/royalty-free-sound-effects/),
 [ZapSplat](https://www.zapsplat.com/)
 
+Sound effects - button presses:  
+[Button Sounds](https://buttons.joshwcomeau.com/)
+
 Sound effects - electronic games:  
 [The Sounds Resource](https://www.sounds-resource.com/)
 

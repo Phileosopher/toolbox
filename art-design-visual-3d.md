@@ -1,15 +1,14 @@
 
 # Tools for creating 3-dimensional elements
 
+Note: more in [game development](cs-software-gamedev.md)
+
 [Autodesk Tinkercad](https://www.tinkercad.com/),
 [Blender⊞■⌘🐧🆓](https://www.blender.org/),
 [K-3D⊞■⌘](http://www.k-3d.org/) ([GitHub](https://github.com/K-3D/k3d)),
 [LibreCAD⊞■⌘🐧](https://librecad.org/) ([SourceForge](https://sourceforge.net/projects/librecad/) and [GitHub](https://github.com/LibreCAD/LibreCAD)),
 [Spline☁](https://spline.design/),
 [VTK🐧](https://vtk.org/)
-
-3D creation and integration:  
-[Unreal Engine](https://www.unrealengine.com/) (with [Unreal Engine Guide](https://github.com/mikeroyal/Unreal-Engine-Guide))
 
 Motion capture (markerless):  
 [iPi Soft](https://ipisoft.com/)

@@ -183,6 +183,7 @@ Topic search:
 [CloudTube](https://tube.cadence.moe/),
 [FreeTube⊞⌘🐧](https://freetubeapp.io/) ([GitHub](https://github.com/FreeTubeApp/FreeTube)),
 [Invidious](https://invidious.io/) ([GitHub](https://github.com/iv-org/invidious)),
+[LibreTube](https://libretube.dev/) ([F-Droid](https://f-droid.org/packages/com.github.libretube/) and [GitHub](https://github.com/libre-tube/LibreTube)),
 [Piped☁](https://piped.video/) ([GitHub](https://github.com/TeamPiped/Piped)),
 [yattee⌘🍎](https://github.com/yattee/yattee)
 
@@ -197,6 +198,8 @@ Channel reviews:
 
 Restricted content:  
 [YouTube Region Restriction Checker☁](https://polsy.org.uk/stuff/ytrestrict.cgi)
+
+Video downloader:  
 
 YouTube Music:  
 [Beatbump](https://beatbump.io/),
