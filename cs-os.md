@@ -11,6 +11,7 @@ Alternative software:
 [Appmus](https://appmus.com/),
 [Capterra](https://www.capterra.com/),
 [Clone Wars💩](https://gourav.io/clone-wars) ([GitHub](https://github.com/GorvGoyl/Clone-Wars)),
+[IzzySoft Apt Repositories🐧💩](https://apt.izzysoft.de/),
 [ListAlternative](https://www.listalternative.com/),
 [SaaSHub](https://www.saashub.com/),
 [Slant](https://www.slant.co/),

@@ -144,6 +144,9 @@ Packet Analysis:
 [TCPDUMP/LIBPCAP🐧](https://www.tcpdump.org/) ([GitHub](https://github.com/the-tcpdump-group/)),
 [Wireshark⊞■⌘](https://www.wireshark.org/) (with [Termshark for TUI](https://termshark.io/) ([GitHub](https://github.com/gcla/termshark)))
 
+Wireshark profiles:  
+[CellStream's Free custom Wireshark Profiles Repository](https://www.cellstream.com/wireshark-profiles-repository/) ([GitHub](https://github.com/amwalding/wireshark_profiles))
+
 OUI/MAC search:  
 [Wireshark's OUI Lookup Tool☁](https://www.wireshark.org/tools/oui-lookup.html),
 [IEEE's OUI Standards List*](http://standards-oui.ieee.org/oui/oui.txt)
@@ -289,6 +292,13 @@ Outgoing port test:
 
 Port scanner - large-scale:  
 [masscan](https://github.com/robertdavidgraham/masscan)
+
+Firewall management:  
+[iptables.io*](https://iptables.io/)
+
+IPS/IDS:  
+[Snort](https://www.snort.org/) ([GitHub](https://github.com/snort3/snort3)),
+[Suricata](https://suricata.io/) ([GitHub](https://github.com/OISF/suricata), with [awesome-suricata💩](https://github.com/satta/awesome-suricata))
 
 ## L5 Session
 

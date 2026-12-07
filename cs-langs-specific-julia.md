@@ -1,5 +1,5 @@
 
-# Tools for the programming language Julia
+# Tools for the Julia programming language
 
 [The Julia Programming Language](https://julialang.org/) ([GitHub](https://github.com/JuliaLang/julia))
 

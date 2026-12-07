@@ -1,6 +1,9 @@
 
 # Tools for acquiring many games
 
+Game information database:  
+[RAWG](https://rawg.io/)
+
 Online repositories:  
 [itch.io](https://itch.io/tools/free)
 

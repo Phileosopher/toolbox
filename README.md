@@ -55,7 +55,13 @@ I've left emoji earmarks for reference, and my frequency of use approximately co
 - Developers keep making new things for new technologies, so this is constantly becoming obsolete or adapting to new standards. From the time you read this, most of this toolbox is good for about 10 years.
 - Addon features have a funny way of becoming built-in features as everyone uses it, and developers often sunset built-in features to make something more efficient or profitable. Nothing is permanent.
 
-Its starting platform:
+Meta:
+
+- 💩 it's a recursed pile of stuff, (presumably) curated by someone else, or it looks badly maintained
+- ~~strikethrough~~ for bad tools, with a clear explanation
+- 🕵️ helps with [trust issues](https://stucky.tech/notes/mind-trust.md)
+
+Starting platform:
 
 - _*_ reference sheet or copy/paste.
 - ☁ browser-based or online-only
@@ -66,36 +72,24 @@ Its starting platform:
 - 🤖 Android
 - 🍎 iOS
 
-Its safety:
-
-- 🕵️ helps with [trust issues](https://stucky.tech/notes/mind-trust.md)
-
-Its convenience:
+Its convenience/scalability:
 
 - ■ standalone files or portable Windows apps (many through [PortableApps.com](https://portableapps.com/))
-- □ CLI-based without GUI (often requires [programming experience](https://trendless.tech/prog-basics))
+- □ CLI-based without GUI (often requires programming experience)
+  - 🐍 runs with Python
 - 💾 self-hostable, or runs easily in a container
-- 🤝 designed for synergistically actualizing collaboratively (i.e., teamwork)
-- 🎰 [machine learning](https://trendless.tech/ml/)
-
-Its scalability:
-
 - 🔌 an affordable/free API, or simply has advertised API documentation
+- 🎰 machine learning
 - ⦿ data-intensive tool
-- 🐍 runs with Python
+- 🤝 designed for synergistically actualizing collaboratively (i.e., teamwork)
 
 Its business model:
 
-- 🆓 or link to GitHub/Sourceforge/GitLab/Codeberg/F-Droid - something like [FLOSS](https://trendless.tech/floss/)
+- 🆓 or link to GitHub/Sourceforge/GitLab/Codeberg/F-Droid - something like [FLOSS](https://stucky.tech/notes/legal-ip-floss.md)
 - ⬆️ freemium model
 - $ requires paying at least some money
 - 🧛 [FAANG/Big Tech](adequate.life/big-tech) website or dependent (i.e., Amazon, Facebook, Microsoft)
   - I [try to avoid these](https://adequate.life/big-tech), but some things aren't avoidable.
-
-Other:
-
-- 💩 it's a recursed pile of stuff, (presumably) curated by someone else, or it looks badly maintained
-- ~~strikethrough~~ for bad tools, with a clear explanation
 
 ## YMMV
 

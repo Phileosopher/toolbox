@@ -110,12 +110,15 @@ Browser/plugins scan:
 Website relationships:  
 [Lightbeam⇉](https://lightbeam.chikl.de/) ([Codeberg](https://codeberg.org/chikl/Lightbeam))
 
-### Anti-trackers
+### Anti-trackers🕵️
 
 Block scripts/ads:  
-[AdNauseam⇉](https://adnauseam.io/),
 [NoScript⇉](https://noscript.net/),
 [uBlock Origin⇉](https://github.com/gorhill/uBlock/)
+
+Block scripts/ads through obfuscation:  
+[AdNauseam⇉](https://adnauseam.io/),
+[Trackmenot⇉](https://www.trackmenot.io/) ([GitHub](https://github.com/vtoubiana/TrackMeNot))
 
 CDN proxy:  
 [Decentraleyes](https://decentraleyes.org/) ([GitLab](https://git.synz.io/Synzvato/decentraleyes)),

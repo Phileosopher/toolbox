@@ -1,5 +1,5 @@
 
-# Tools for consuming lots of text information
+# Tools for consuming lots of written information
 
 Book reading estimation:  
 [How Long to Read☁](https://www.howlongtoread.com/)

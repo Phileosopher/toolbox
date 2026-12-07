@@ -12,11 +12,6 @@ Cloud security:
 All-in-one cloud software:  
 [OpenStack🆓](https://www.openstack.org/)
 
-## Self-hosting
-
-NAS:  
-[XigmaNAS](https://xigmanas.com/)
-
 ## Backup/Sync
 
 CLI automation:  
@@ -78,12 +73,18 @@ Streaming servers:
 [Open Hospital](https://www.open-hospital.org/) ([GitHub](https://github.com/informatici/openhospital)),
 [OpenMRS](https://openmrs.org/)
 
-## LMS (learning management system) for Educators
+## Learning Management Systems (LMS) for educators
 
 [ATutor⊞🐧](https://atutor.github.io/atutor/index.html) ([GitHub](https://github.com/atutor/ATutor)),
 [FlightPath⊞🐧](https://getflightpath.com/) ([GitHub](https://github.com/swampopus/flightpath)),
 [Moodle🐧](https://moodle.org/) ([GitHub](https://github.com/moodle/moodle)),
 [Omeka🐧](https://omeka.org/) ([GitHub](https://github.com/omeka))
+
+## Industrial Control Systems (ICS)
+
+Security:  
+[ICS-Security-Tools💩](https://github.com/ITI/ICS-Security-Tools),
+[awesome-industrial-control-system-security💩](https://github.com/hslatman/awesome-industrial-control-system-security)
 
 ## Enterprise computing community
 

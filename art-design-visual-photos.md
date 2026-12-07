@@ -9,6 +9,9 @@ Photo ID cards:
 
 ## Photo/Data Management
 
+Basic photo viewer:  
+[gThumb🐧](https://wiki.gnome.org/Apps/Gthumb) ([GitLab](https://gitlab.gnome.org/GNOME/gthumb))
+
 Negatives database management:  
 [darktable⊞■⌘🐧🆓](https://www.darktable.org/)
 

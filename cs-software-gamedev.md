@@ -39,8 +39,7 @@ Sega Genesis/Mega Drive:
 ## Learning
 
 [awesome-game-design](https://github.com/Roobyx/awesome-game-design),
-[awesome-learn-gamedev](https://github.com/notpresident35/awesome-learn-gamedev),
-[Game-Development-Guide](https://github.com/mikeroyal/Game-Development-Guide)
+[awesome-learn-gamedev](https://github.com/notpresident35/awesome-learn-gamedev)
 
 2D games:  
 [2D Game Development: From Zero To Hero](https://therealpenaz91.itch.io/2dgd-f0th) ([GitHub](https://github.com/2DGD-F0TH/2DGD_F0TH))

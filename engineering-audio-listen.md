@@ -1,5 +1,5 @@
 
-# Tools for acquiring lots of audio information
+# Tools for consuming audio
 
 [awesome-music-listening💩](https://github.com/ybayle/awesome-music-listening)
 

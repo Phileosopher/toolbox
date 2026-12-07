@@ -19,7 +19,7 @@ Game environment:
 [PhysicsEditor](https://www.codeandweb.com/physicseditor)
 
 GPU API:  
-[Vulkan🔌](https://www.khronos.org/vulkan/) (with [Vulkan Guide](https://github.com/mikeroyal/Vulkan-Guide))
+[Vulkan🔌](https://www.khronos.org/vulkan/)
 
 ## Specific Elements
 

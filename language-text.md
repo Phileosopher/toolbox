@@ -1,5 +1,5 @@
 
-# Tools for writing
+# Tools for all-purpose text management
 
 Plaintext editor:  
 [markor🤖](https://github.com/gsantner/markor),

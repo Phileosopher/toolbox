@@ -18,7 +18,20 @@ Ad-blocking - list:
 DNS/DHCP services:  
 [pi-hole/FTL](https://github.com/pi-hole/FTL)
 
+## Learning
+
+Books:  
+[Beej's Guide to Network Programming](https://beej.us/guide/bgnet/),
+[Computer Networks From Scratch](https://www.networksfromscratch.com/),
+[Google SRE books](https://sre.google/books/)
+
+Tutorials:  
+[OmniSecu.com](https://www.omnisecu.com/index.php)
+
 ## Network Layer Stack
+
+Protocol research:  
+[RFC Editor](https://www.rfc-editor.org/)
 
 E2E encryption:  
 [SCION Internet Architecture](https://scion-architecture.net/)

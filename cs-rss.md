@@ -45,3 +45,6 @@ Twitch livestreams:
 YouTube video feeds:  
 [Podify](https://www.podify.org/) ([GitHub](https://github.com/podify-org/podify)),
 [YouCast](http://youcast.i3arnon.com/) ([GitHub](https://github.com/i3arnon/YouCast))
+
+Recent updates only:  
+[Fraidycat⇉⊞⌘🐧](https://fraidyc.at/)

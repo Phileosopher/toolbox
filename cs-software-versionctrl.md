@@ -47,8 +47,6 @@ Large file storage:
 
 ### GitHub
 
-[GitHub☁](https://github.com/)
-
 GitHub front-end:  
 [GotHub](https://gh.akisblack.dev/)
 

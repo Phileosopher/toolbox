@@ -5,7 +5,7 @@
 [The Hello World Collection](http://helloworldcollection.de/),
 [helloworlds](https://github.com/forkingachild/helloworlds)
 
-## Quick-Reference
+## Learning and quick-reference
 
 Cheat sheets💩:  
 [Awesome Cheatsheets](https://lecoupa.github.io/awesome-cheatsheets/) ([GitHub](https://github.com/LeCoupa/awesome-cheatsheets)),
@@ -19,6 +19,9 @@ Cheat sheets💩:
 
 Cheat sheets - MATLAB/Python/Julia:  
 [MATLAB--Python--Julia cheatsheet](https://cheatsheets.quantecon.org/) ([GitHub](https://github.com/QuantEcon/))
+
+Implementation examples:  
+[PLEAC - Programming Language Examples Alike Cookbook](https://pleac.sourceforge.net/)
 
 ## Specific-use languages
 

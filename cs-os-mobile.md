@@ -30,6 +30,9 @@ Camera:
 Remove ad software:  
 [UnlockAPK's AdFree Tool](https://unlockapk.com/AdFree-Tool.php)
 
+Anti-tracking🕵️:  
+[Fauxx](https://f-droid.org/en/packages/com.fauxx.full/) ([GitHub](https://github.com/digital-grease/fauxx))
+
 Email:  
 [FairEmail](https://email.faircode.eu/),
 [K-9 Mail](https://k9mail.app/) ([GitHub](https://github.com/k9mail/k9mail.app))

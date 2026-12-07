@@ -1,5 +1,5 @@
 
-# Tools for the programming language JavaScript
+# Tools for the JavaScript programming language
 
 JS katas:  
 [js-assignments: Javascript assignments, tasks and katas](https://github.com/it-shark-pro/js-assignments)
@@ -27,6 +27,11 @@ Front-end courses:
 
 Node:  
 [npm](https://www.npmjs.com/)
+
+## Debugging/testing
+
+Testing:  
+[Jest](https://jestjs.io/) ([GitHub](https://github.com/jestjs/jest))
 
 ## Optimization
 

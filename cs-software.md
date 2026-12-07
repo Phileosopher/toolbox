@@ -21,7 +21,6 @@ Piles of everything💩:
 [Become a Programmer, Motherfucker](http://programming-motherfucker.com/become.html),
 [best-of-generator□](https://github.com/best-of-lists/best-of-generator), [best-of-lists](https://github.com/best-of-lists/best-of),
 [curated-programming-resources](https://github.com/Michael0x2a/curated-programming-resources),
-[Developer-Handbook](https://github.com/mikeroyal/Developer-Handbook),
 [developer-support-group](https://github.com/vaibhav18matere/developer-support-group),
 [generated-awesomeness](https://github.com/orsinium-labs/generated-awesomeness),
 [Helpful-Tech-Resources](https://github.com/lovelacecoding/Helpful-Tech-Resources),
@@ -73,6 +72,7 @@ Zero-config tools:
 
 ## Learning
 
+[Beej's Guides](https://beej.us/guide/),
 [pointers-for-software-engineers💩](https://github.com/vicoyeh/pointers-for-software-engineers)
 
 Books:  

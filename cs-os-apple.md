@@ -22,6 +22,14 @@ Apple Bootloader:
 Apple software and devices database:  
 [AppleDB](https://appledb.dev/)
 
+macOS security:  
+[macOS Security Compliance Project (mSCP)](https://pages.nist.gov/macos_security/) ([GitHub](https://github.com/usnistgov/macos_security))
+
+## Learning
+
+Security and privacy:  
+[macOS-Security-and-Privacy-Guide](https://drduh.github.io/macOS-Security-and-Privacy-Guide/) ([GitHub](https://github.com/drduh/macOS-Security-and-Privacy-Guide))
+
 ## Search Enhancement
 
 [Alfred](https://www.alfredapp.com/)

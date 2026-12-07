@@ -1,6 +1,8 @@
 
 # Tools for consuming specific social networks
 
+NOTE: [all specific social media for the fediverse moved here](cs-networks-social-fediverse.md)
+
 ## Media-based social networks
 
 Everything-at-once:  
@@ -11,8 +13,7 @@ Wikis:
 [Wikipedia🧛](https://www.wikipedia.org/)
 
 Text/post feed:  
-[X/Twitter🧛](https://twitter.com/)
-[Mastodon🍎🤖🕵️](https://joinmastodon.org/),
+[X/Twitter🧛](https://twitter.com/),
 [Minds](https://www.minds.com/)
 
 Text/post feed - alt-tech:  
@@ -21,9 +22,14 @@ Text/post feed - alt-tech:
 [Parler](https://www.parler.com/),
 [Truth Social](https://truthsocial.com/)
 
+Textboard:  
+[4chan](https://4chan.org/),
+[8chan/8kun](https://8kun.top/),
+[Channel4 BBS](https://4-ch.net/4ch),
+[Minichan](https://minichan.net/)
+
 Topical forums:  
 [Reddit🧛](https://reddit.com),
-[Lemmy🍎🤖](https://join-lemmy.org/),
 [The Something Awful Forums](https://forums.somethingawful.com/)
 
 Books and reviews:  
@@ -37,7 +43,6 @@ Videos:
 [Dailymotion](https://www.dailymotion.com/),
 [Meta's Facebook Live🧛](https://www.facebook.com/watch/live/),
 [Odysee](https://odysee.com/),
-[PeerTube](https://joinpeertube.org/),
 [Vimeo](https://vimeo.com/watch),
 [Google's YouTube🧛](https://www.youtube.com/)
 
@@ -47,14 +52,8 @@ Videos - short-form:
 
 Images:  
 [9GAG](https://9gag.com/),
-[DeviantArt🧛](https://www.deviantart.com/),
 [Flickr🔌🧛](https://www.flickr.com/),
 [Pinterest🍎🤖](https://pinterest.com)
-
-Images - alt-tech:  
-[4chan](https://4chan.org/),
-[8chan/8kun](https://8kun.top/),
-[Minichan](https://minichan.net/)
 
 Images feed:  
 [Meta's Instagram🧛](https://www.instagram.com/)
@@ -62,6 +61,7 @@ Images feed:
 Blog posts/articles:  
 [Medium🧛](https://medium.com/),
 [Substack](https://substack.com/),
+[Telescope](https://telescope.ac/),
 [WordPress](https://wordpress.com/)
 
 Simultaneous group chat:  
@@ -78,17 +78,30 @@ Simultaneous group chat - IRC search:
 ## Creator-based social networks
 
 [Behance🍎](https://www.behance.net/),
+[DeviantArt🧛](https://www.deviantart.com/),
 [Dribbble🍎🤖](https://dribbble.com/),
-[Newgrounds.com](https://www.newgrounds.com/)
+[Newgrounds.com](https://www.newgrounds.com/),
+[VERO](https://vero.co/)
+
+Story publishing:  
+[Wattpad](https://www.wattpad.com/)
+
+Music publishing:  
+[ReverbNation](https://www.reverbnation.com/)
+
+Software development:  
+[BetaList](https://betalist.com/),
+[GitHub🧛](https://github.com/),
+[Product Hunt](https://www.producthunt.com/)
+
+Knitting, crochet, fiber arts:  
+[Ravelry](https://www.ravelry.com/)
 
 Video multicast:  
 [Restream⇉](https://restream.io/)
 
 Shared screen experience:  
 [Kosmi](https://kosmi.io/)
-
-Cross-platform influencer following:  
-[Fraidycat⇉⊞⌘🐧](https://fraidyc.at/)
 
 ## Specific subject-based social networks
 
@@ -119,6 +132,19 @@ Media - electronic games:
 
 Media - films:  
 [Letterboxd](https://letterboxd.com/)
+
+IRL - dating🧛:  
+[Bumble](https://bumble.com/),
+[Christian Mingle](https://www.christianmingle.com/),
+[Coffee Meets Bagel](https://www.coffeemeetsbagel.com/),
+[Cupid Media dating network💩](https://www.cupidmedia.com/our-sites/),
+[eharmony](https://www.eharmony.com/),
+[EliteSingles](https://www.elitesingles.com/),
+[Match](https://www.match.com/),
+[OkCupid](https://www.okcupid.com/),
+[Home – The League](https://www.theleague.com/),
+[WhatsYourPrice](https://www.whatsyourprice.com/),
+[Zoosk](https://www.zoosk.com/)
 
 IRL - nearby neighbors:  
 [Nextdoor](https://nextdoor.com/)
@@ -180,33 +206,206 @@ Topic search:
 
 ## Google's YouTube front-ends and enhancements🧛
 
+### Front-ends
+
+[The Best of YouTube☁](https://bestofyoutube.com/),
 [CloudTube](https://tube.cadence.moe/),
 [FreeTube⊞⌘🐧](https://freetubeapp.io/) ([GitHub](https://github.com/FreeTubeApp/FreeTube)),
 [Invidious](https://invidious.io/) ([GitHub](https://github.com/iv-org/invidious)),
 [LibreTube](https://libretube.dev/) ([F-Droid](https://f-droid.org/packages/com.github.libretube/) and [GitHub](https://github.com/libre-tube/LibreTube)),
 [Piped☁](https://piped.video/) ([GitHub](https://github.com/TeamPiped/Piped)),
-[yattee⌘🍎](https://github.com/yattee/yattee)
+[SkyTube🤖](https://f-droid.org/packages/free.rm.skytube.oss/) ([GitHub](https://github.com/SkyTubeTeam/SkyTube)),
+[ViewTube](https://viewtube.wiki/) ([GitHub](https://github.com/ViewTube/viewtube)),
+[yattee⌘🍎](https://github.com/yattee/yattee),
+[youtube-local⊞](https://github.com/user234683/youtube-local)
+
+YouTube Music:  
+[Beatbump☁](https://beatbump.io/),
+[Hyperpipe☁](https://hyperpipe.surge.sh/),
+[SimpMusic](https://www.simpmusic.org/) ([F-Droid](https://f-droid.org/packages/com.maxrave.simpmusic/) and [GitHub](https://github.com/maxrave-dev/SimpMusic)),
+[YTMDesktop⊞⌘🐧](https://ytmdesktop.app/) ([GitHub](https://github.com/ytmdesktop/ytmdesktop))
+
+Front-end selection⇉:  
+[yt-siphon](https://github.com/d3vr/yt-siphon)
+
+Front-end selection - Invidious redirect:  
+[Invidious Redirect⇉](https://addons.mozilla.org/en-US/firefox/addon/hooktube-redirect/) ([GitHub](https://github.com/metiis/invidious-redirect)),
+[Select instance☁](https://redirect.invidious.io/),
+[Youtube to Invidious script⇉](https://greasyfork.org/en/scripts/375264-youtube-to-invidious),
 
 TV channel experience:  
 [YTCH](https://ytch.tv/)
 
-Ad blocking:  
-[SponsorBlock🔌](https://sponsor.ajay.app/) ([GitHub](https://github.com/ajayyy/SponsorBlock))
+Android TV:  
+[SmartTube🤖](https://smarttubeapp.github.io/) ([F-Droid](https://f-droid.org/packages/app.smarttube.fdroid/) and [GitHub](https://github.com/yuliskov/SmartTube))
+
+CLI player□:  
+[yewtube](https://github.com/mps-youtube/yewtube),
+[ytfzf](https://github.com/pystardust/ytfzf)
+
+Audio-only player:  
+[YMusic⊞⌘🐧🤖](https://ymusic.io/) ([GitHub](https://github.com/ymusic-io/YMusicV4))
+
+Multiple video viewer:  
+[ViewSync☁](https://viewsync.net/)
+
+### Discovery
+
+Live videos:  
+[YouTube Live🧛](https://www.youtube.com/channel/UC4R8DWoMoI7CAwX8_LjQHig)
+
+Subscription manager:  
+[PocketTube](https://pockettube.io/) ([GitHub](https://github.com/NabokD/pockettube))
+
+Subscription manager - view latest videos:  
+[FreshTube](https://porjo.github.io/freshtube/) ([GitHub](https://github.com/porjo/freshtube))
 
 Channel reviews:  
 [Favoree☁](https://www.favoree.io/)
 
-Restricted content:  
-[YouTube Region Restriction Checker☁](https://polsy.org.uk/stuff/ytrestrict.cgi)
+Barely-viewed videos:  
+[Astronaut](https://astronaut.io/),
+[Petit tube](https://petittube.com/),
+[Trinding](https://trinding.com/)
 
-Video downloader:  
+Search:  
+[Advanced Search for YouTube☁](https://playlists.at/youtube/search/),
+[YouTube Search Fixer⇉](https://phoennix.gitlab.io/youtubesearchfix/),
+[yt-fts□](https://github.com/NotJoeMartinez/yt-fts)
 
-YouTube Music:  
-[Beatbump](https://beatbump.io/),
-[Hyperpipe](https://hyperpipe.surge.sh/)
+Search comments:  
+[Comments Search for YouTube⇉](https://chromewebstore.google.com/detail/comments-search-for-youtu/fbbhnhgdgjbfnkoiiedglmlnmleefjga) ([GitHub](https://github.com/lettapp/ytcs))
+[Hadzy☁](https://hadzy.com/),
+[YCF☁](https://ytcomment.kmcat.uk/)
+
+Search location:  
+[MW Geofind☁](https://mattw.io/youtube-geofind/)
+
+Search unlisted videos:  
+[Unlisted Videos☁](https://unlistedvideos.com/)
+
+Search deleted/private videos/playlists:  
+[quite a playlist☁](https://quiteaplaylist.com/)
 
 Archived YouTube data:  
+[hobune](https://hobune.stream/),
 [Internet Archive's Youtube Videos](https://archive.org/details/youtubecrawl)
+
+### Viewing optimizations
+
+Rapid multi-tool:  
+[Max RF's Enhancer for YouTube⇉](https://www.mrfdev.com/enhancer-for-youtube),
+[ImprovedTube⇉](https://improvedtube.com/),
+[YouTube Booster⇉](https://chromewebstore.google.com/detail/youtube-booster/dajnidicmkknmmbapmmmlemjdfolgjnf)
+
+Skip silence in videos:  
+[Jump Cutter⇉](https://chromewebstore.google.com/detail/jump-cutter/lmppdpldfpfdlipofacekcfleacbbncp)
+
+Slowdown for imitation:  
+[SlowTube☁](https://namu.org/apps/slowtube)
+
+Content blocking - ads:  
+[SponsorBlock🔌](https://sponsor.ajay.app/) ([GitHub](https://github.com/ajayyy/SponsorBlock)),
+[yout-ube.com☁](https://www.yout-ube.com/)
+
+Content blocking - distractions:  
+[clickbait-remover-for-youtube⇉](https://github.com/pietervanheijningen/clickbait-remover-for-youtube),
+[Focused YouTube⇉](https://makaroni4.com/focused-youtube) ([GitHub](https://github.com/makaroni4/focused_youtube)),
+[Less Addictive YouTube⇉](https://github.com/AlexisDrain/Less-Addictive-YouTube),
+[Unhook⇉](https://unhook.app/)
+
+Content blocking - specific videos/creators:  
+[blocktube⇉](https://github.com/amitbl/blocktube),
+[Channel Blocker⇉](https://addons.mozilla.org/en-US/firefox/addon/youtube-cleaner/),
+[YT: not interested in one click script⇉](https://greasyfork.org/en/scripts/396936-yt-not-interested-in-one-click)
+
+Content notation - adjacent note-taking:  
+[Rocket Note⇉](https://getrocketnote.com/),
+[Instadeq's Youtube Notes☁](https://instadeq.com/youtube-notes/)
+
+Content notation - timestamped bookmarks:  
+[Bookmark It](https://bookmark-it.happydevelopers.co/)
+
+Comment timestamps:  
+[YouTube Timestamp Comments⇉](https://chromewebstore.google.com/detail/youtube-timestamp-comment/khngjoedfeicfbjlcfmiigbokbnlibei/related)
+
+Comments from Reddit:  
+[Karamel⇉](https://chromewebstore.google.com/detail/karamel-view-reddit-comme/halllmdjninjohpckldgkaolbhgkfnpe?hl=en)
+
+Stream H.264 instead of VP8/VP9:  
+[h264ify⇉](https://github.com/erkserkserks/h264ify)
+
+### Downloading
+
+Video downloader:  
+[deturl.com☁](https://deturl.com/),
+[DownTube🍎](https://github.com/MrAdamBoyd/DownTube),
+[pytube🐍](https://github.com/pytube/pytube),
+[youtube-dl-server🔌□](https://github.com/manbearwiz/youtube-dl-server),
+[YoutubeDownloader⊞⌘🐧](https://github.com/Tyrrrz/YoutubeDownloader),
+[YouTube Downloader(PHP)](https://github.com/Athlon1600/youtube-downloader)
+
+Video downloader with audio converter:  
+[Loader.to☁](https://loader.to/),
+[noTube☁](https://notube.lol/),
+[OnlyMP3☁](https://onlymp3.to/),
+[SongTube](https://github.com/SongTube/SongTube-App),
+[yaydl□](https://code.rosaelefanten.org/yaydl) ([GitHub](https://github.com/dertuxmalwieder/yaydl)),
+[YConverter☁](https://yconverter.cc/en59),
+[YTMP3☁](https://yt-to-mp3.net/),
+[YooDownload☁](https://yoodownload.com/),
+[Yout.com☁](https://yout.com/),
+[Youtube 4K Downloader☁](https://youtube4kdownloader.com/)
+
+Video downloader with audio converter and metadata download:  
+[Ytmdl](https://ytmdl.deepjyoti30.dev/) ([Github](https://github.com/deepjyoti30/ytmdl))
+
+Video downloader with preliminary clipping:  
+[HashCut☁](https://www.hashcut.com/),
+[YT Cutter☁](https://ytcutter.link/)
+
+Video downloader with preliminary clipping and cropping:  
+[ytCropper☁](https://ytcropper.com/)
+
+Video downloader - livestreams:  
+[ytarchive](https://github.com/Kethsar/ytarchive)
+
+Video downloader - GIF generator:  
+[gif-machine](https://github.com/lelandbatey/gif-machine),
+[GIFit⇉](https://github.com/takempf/GIFit)
+
+Video downloader - channels:  
+[youtube_channel_archiver](https://github.com/dmn001/youtube_channel_archiver)
+
+Video downloader - subscriptions:  
+[youtube-cdl□](https://github.com/anatolykopyl/youtube-cdl),
+[youtube-dl-subscriptions🐍](https://github.com/mewfree/youtube-dl-subscriptions)
+
+YouTube Music library downloader:  
+[youtube-music-library-exporter](https://github.com/eexit/youtube-music-library-exporter)
+
+Video metadata:  
+[YTLarge's Data Viewer☁](https://ytlarge.com/data-viewer),
+[MW Metadata☁](https://mattw.io/youtube-metadata/),
+[Youtube Data Viewer☁](https://tubepilot.ai/tools/youtube-data-viewer/),
+[Youtube Lookup☁](https://youtube-lookup.vercel.app/),
+[YouTube-MA□](https://github.com/CorentinB/YouTube-MA)
+
+Video metadata - thumbnail download:  
+[Boing Boing's YouTube thumbnail grabber☁](https://boingboing.net/features/getthumbs),
+[Get YouTube Video Thumbnail Image☁](https://www.get-youtube-thumbnail.com/),
+[YTI☁](https://youtubethumbnailimage.com/)
+
+Post-download stripping advertisements:  
+[SponSkrub](https://github.com/faissaloo/SponSkrub)
+
+### Sharing
+
+Check for regional restriction:  
+[YouTube Region Restriction Checker☁](https://polsy.org.uk/stuff/ytrestrict.cgi)
+
+Link copy with timestamps:  
+[YTStamps☁](https://ytstamps.netlify.app/)
 
 ## Kik front-ends and enhancements
 
@@ -248,6 +447,11 @@ Video downloader:
 
 Export Facebook archive JSON to table:  
 [fbjson2table🐍](https://pypi.org/project/fbjson2table/)
+
+## Meta's Instagram front-ends and enhancements🧛
+
+Video downloader:  
+[YT5s](https://yt5s.com/en/home)
 
 ## Pinterest front-ends and enhancements
 
