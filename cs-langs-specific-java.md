@@ -9,5 +9,8 @@ Object-oriented library:
 
 ## Learning
 
+Videos:  
+[Java Guides](https://www.youtube.com/@JavaGuides)
+
 Design patterns:  
 [Java Design Patterns](https://java-design-patterns.com/) ([GitHub](https://github.com/iluwatar/java-design-patterns))

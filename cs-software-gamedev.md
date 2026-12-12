@@ -87,6 +87,7 @@ Web game engine - HTML5:
 [Vulkan](https://vulkan.org/)
 
 RTS engines:  
+[Nanolathe](https://nanolathe.gg/) ([GitHub](https://github.com/nanolathe-gg/nanolathe))
 [permafrost-engine](https://github.com/eduard-permyakov/permafrost-engine)
 
 RPG:  

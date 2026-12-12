@@ -1,7 +1,9 @@
 
-# Tools for acquiring lots of information via search
+# Tools for searching internet information
 
-Search engine🧛:  
+## Search engines
+
+Big search engine🧛:  
 [100 Search Engines💩](https://www.100searchengines.com/huge-list-search-engines.htm),
 [Bing](https://www.bing.com/),
 [DuckDuckGo](https://duckduckgo.com/) (with [!bang operators*](https://mosermichael.github.io/duckduckbang/html/main.html)),
@@ -29,11 +31,6 @@ Human-curated search:
 Open content:  
 [ibiblio](https://www.ibiblio.org/)
 
-## Current Information
-
-Reddit search engine:  
-[Redditle](https://redditle.com/)
-
 Overlooked searches:  
 [Marginalia Search☁](https://search.marginalia.nu/),
 [Million Short☁](https://millionshort.com/)
@@ -41,11 +38,10 @@ Overlooked searches:
 Blacklist specific websites from web search:  
 [Wiper⇉](https://github.com/davidahmed/wiper)
 
-Military/terrorist activities:  
-[liveuamap.com](https://liveuamap.com/)
-[Mapping & Monitoring💩](https://start.me/p/7k4BnY/mapping-monitoring)
+Search on old computers:  
+[FrogFind!](https://frogfind.com/) ([GitHub](https://github.com/ActionRetro/FrogFind))
 
-## Archived Web
+## Archived internet search
 
 Archived internet pages:  
 [archive.today⇉](https://archive.today/) (w/ [mirror](https://archive.md/)),

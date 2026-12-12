@@ -44,7 +44,12 @@ Node-based UIs:
 Design systems:  
 [Pinterest's Gestalt](https://gestalt.pinterest.systems/) ([GitHub](https://github.com/pinterest/gestalt))
 
-## Libraries: specific elements and interactions
+### Specific UI styles
+
+Final Fantasy VII theme:  
+[Materia UI](https://materia-ui.com/) ([GitHub](https://github.com/bruceblay/materia-ui))
+
+### Specific elements and interactions
 
 Charts (with D3.js):  
 [Recharts](https://recharts.github.io/) ([GitHub](https://github.com/recharts/recharts))
@@ -64,7 +69,7 @@ Spinners:
 Toasts:  
 [React-Toastify](https://fkhadra.github.io/react-toastify/introduction/) ([GitHub](https://github.com/fkhadra/react-toastify))
 
-### Lists and tables
+#### Lists and tables
 
 [flatlist-react](https://github.com/beforesemicolon/flatlist-react),
 [react-tabllist](https://github.com/oceanxy/react-tabllist)
@@ -116,7 +121,7 @@ Swipeable list:
 [react-swipeable-list](https://github.com/sanddev-com/react-swipeable-list),
 [react-swipeable-list](https://github.com/marekrozmus/react-swipeable-list)
 
-## Libraries: specific trending design patterns
+### Specific trending design patterns
 
 Arco:  
 [Arco Design](https://arco.design/) ([GitHub](https://github.com/arco-design/arco-design))

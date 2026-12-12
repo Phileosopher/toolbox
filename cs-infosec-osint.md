@@ -24,6 +24,10 @@ Search engines:
 [Search-22](https://search-22.com/),
 [Search engines](https://start.me/p/b56G5Q/search-engines),
 
+Military/terrorist activities:  
+[liveuamap.com](https://liveuamap.com/)
+[Mapping & Monitoring💩](https://start.me/p/7k4BnY/mapping-monitoring)
+
 Journalistic investigation:  
 [OCCRP Aleph☁](https://aleph.occrp.org/),
 [Poliscoops☁](https://poliscoops.eu/),

@@ -77,6 +77,9 @@ Extremely small and portable:
 [Knoppix](https://www.knopper.net/knoppix/index-en.html),
 [Tiny Core Linux](http://tinycorelinux.net/)
 
+Extremely small and portable - floppy-based Macintosh:  
+[nugget-linux](https://github.com/ActionRetro/nugget-linux)
+
 Media center:  
 [Kodi](https://kodi.tv/)
 

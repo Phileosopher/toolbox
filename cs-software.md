@@ -10,6 +10,7 @@ Piles of everything💩:
 [awesome-awesome-awesome](https://github.com/t3chnoboy/awesome-awesome-awesome),
 [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness),
 [awesome](https://github.com/cn-80/awesome),
+[awesome-computer-science-opportunities](https://github.com/anu0012/awesome-computer-science-opportunities),
 [awesome-for-non-programmers](https://github.com/szabgab/awesome-for-non-programmers),
 [Awesome-Learning-Resources](https://github.com/GDGAhmedabad/Awesome-Learning-Resources),
 [Awesome-List](https://github.com/ryparker/Awesome-List),
@@ -17,6 +18,8 @@ Piles of everything💩:
 [awesome-programmer](https://github.com/dhilipsiva/awesome-programmer),
 [awesome_roadmaps](https://github.com/mkassm/awesome_roadmaps),
 [Awesome Resources](https://shahednasser.github.io/awesome-resources/),
+[awesome-resources](https://github.com/meet59patel/awesome-resources),
+[AwesomeResources](https://codheadclub.github.io/AwesomeResources/) ([GitHub](https://github.com/CodheadClub/AwesomeResources)),
 [Awesome Viewer](https://awesome.digitalbunker.dev/),
 [Become a Programmer, Motherfucker](http://programming-motherfucker.com/become.html),
 [best-of-generator□](https://github.com/best-of-lists/best-of-generator), [best-of-lists](https://github.com/best-of-lists/best-of),
@@ -24,10 +27,13 @@ Piles of everything💩:
 [developer-support-group](https://github.com/vaibhav18matere/developer-support-group),
 [generated-awesomeness](https://github.com/orsinium-labs/generated-awesomeness),
 [Helpful-Tech-Resources](https://github.com/lovelacecoding/Helpful-Tech-Resources),
+[KEEBOX LIST](https://andriksantos.com/keebox/) ([GitHub](https://github.com/andriksantos/keebox)),
 [learn-to-program](https://github.com/karlhorky/learn-to-program),
+[Learning Resources](https://codeclannigeria.github.io/learning-resources/) ([GitHub](https://github.com/codeclannigeria/learning-resources)),
 [List-of-Learning-Resources](https://github.com/jobream/List-of-Learning-Resources),
 [lists](https://github.com/jnv/lists),
 [p1xt-guides](https://github.com/P1xt/p1xt-guides),
+[Recommendations for Engineers](https://pawelcislo.com/recommendations/) ([GitHub](https://github.com/pyxelr/recommendations-for-engineers)),
 [Resource Hub](https://resources.dscvit.com/) ([GitHub](https://github.com/GDGVIT/Resource-Hub))
 [Resources](https://github.com/birdbee44/Resources),
 [resources](https://bycorsanchez.github.io/resources/) ([GitHub](https://github.com/BycorSanchez/resources)),
@@ -73,6 +79,8 @@ Zero-config tools:
 ## Learning
 
 [Beej's Guides](https://beej.us/guide/),
+[dev-log💩](https://github.com/KleoPetroff/dev-log),
+[Opinionated Guides' Engineering](https://opguides.info/engineering/engineering/) ([GitHub](https://github.com/VegaDeftwing/opinionatedguide)),
 [pointers-for-software-engineers💩](https://github.com/vicoyeh/pointers-for-software-engineers)
 
 Books:  
@@ -94,6 +102,7 @@ Lectures:
 [programming-talks](https://github.com/hellerve/programming-talks)
 
 Courses/Tutorials:  
+[freeCodeCamp's Free Online Programming & Computer Science Courses💩](https://www.freecodecamp.org/news/free-online-programming-cs-courses),
 [GeeksforGeeks](https://www.geeksforgeeks.org/),
 [How to be a Programmer](https://braydie.gitbooks.io/how-to-be-a-programmer/) ([GitHub](https://github.com/braydie/HowToBeAProgrammer)),
 [open-source-cs](https://github.com/ForrestKnight/open-source-cs),

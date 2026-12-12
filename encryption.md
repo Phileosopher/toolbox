@@ -20,3 +20,8 @@ Hash calculators - SHA-1:
 
 Hash calculators - SHA-256:  
 [SHA-256 hash calculator☁](https://xorbin.com/tools/sha256-hash-calculator)
+
+## Decryption
+
+Ransomware algorithms:  
+[The No More Ransom Project's Decryption Tools](https://www.nomoreransom.org/en/decryption-tools.html)

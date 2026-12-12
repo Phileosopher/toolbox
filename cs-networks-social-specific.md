@@ -493,6 +493,9 @@ Full front-ends - scraped images and videos:
 [Redinfinite](https://redinfinite.com/)
 [Scrolller](https://scrolller.com/)
 
+Search engine:  
+[Redditle](https://redditle.com/)
+
 Random content:  
 [Wisdom of reddit](https://wisdomofreddit.com/)
 

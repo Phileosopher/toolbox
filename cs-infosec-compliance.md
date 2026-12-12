@@ -12,6 +12,11 @@ Hardening/auditing - mobile devices:
 Remove old Java versions:  
 [Java Uninstall Tool⊞](https://java.com/en/download/uninstalltool.jsp)
 
+## Learning
+
+Ransomware:  
+[The No More Ransom Project](https://www.nomoreransom.org/)
+
 ## Surveillance
 
 Video surveillance:  
@@ -33,3 +38,11 @@ User profiles:
 
 Security events log:  
 [WinLogOnView⊞■](https://www.nirsoft.net/utils/windows_log_on_times_view.html)
+
+### Ransomware
+
+Intelligence:  
+[RansomLook](https://www.ransomlook.io/)
+
+Ransomware negotiation$:  
+[Night Lion](https://nightlion.com/)

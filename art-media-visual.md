@@ -113,8 +113,10 @@ Screencaps:
 [unDraw](https://undraw.co/illustrations), [useAnimations](https://useanimations.com/),
 [WOOBRO.design](https://woobro.design/)
 
-React components:  
-[React Kawaii](https://react-kawaii.vercel.app/)
-
 Content creator graphics:  
 [PixelPro.io Free Graphics](https://pixelpro.io/graphics)
+
+React illustration components:  
+[React Kawaii](https://react-kawaii.vercel.app/)
+
+More at [React components](art-media-visual-ui-js-react.md)
