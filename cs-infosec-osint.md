@@ -149,7 +149,7 @@ Username search:
 [maigret💾🐍](https://github.com/soxoj/maigret),
 [namecheckr](https://www.namecheckr.com/),
 [userrecon](https://github.com/wishihab/userrecon),
-[UserSearch.org](https://usersearch.org/)
+[UserSearch.com](https://usersearch.com/)
 
 Clubhouse:  
 [Clubhouse Database](https://clubhousedb.com/)
