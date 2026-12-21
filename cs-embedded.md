@@ -10,11 +10,15 @@ Hardware vendors:
 [Arduino](https://www.arduino.cc/),
 [Micro:bit](https://microbit.org/),
 [ODROID](https://www.hardkernel.com/),
+[PINE64](https://pine64.org/),
 [Raspberry Pi](https://www.raspberrypi.com/),
 [smoothieboard](https://smoothieware.org/smoothieboard)
 
 Raspberry Pi verified peripherals:  
 [RPi Verified Peripherals*](https://elinux.org/RPi_VerifiedPeripherals)
+
+Beeper:  
+[Beepy](https://beepy.sqfmi.com/)
 
 ## Firmware
 
@@ -41,6 +45,14 @@ Python implementation🐍:
 
 Wi-Fi interfaces:  
 [MicroWifi](https://github.com/jczic/MicroWifi)
+
+Embedded OS:  
+[Eclipse ThreadX](https://threadx.io/) ([GitHub](https://github.com/eclipse-threadx/threadx))
+
+## Learning
+
+PineTime:  
+[awesome-pinetime](https://github.com/sethitow/awesome-pinetime)
 
 ## Embedded community
 

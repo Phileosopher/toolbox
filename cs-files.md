@@ -12,7 +12,7 @@ Filetype test files:
 File preview:  
 [QuickLook⊞🧛](https://apps.microsoft.com/store/detail/quicklook/9NV4BS3L1H4S)
 
-## File Analysis - Individual
+## Individual file analysis
 
 Specific file information:  
 [FileAlyzer⊞■](https://www.safer-networking.org/products/filealyzer/)
@@ -24,7 +24,7 @@ Metadata analysis:
 CHM(winhelp) viewer:  
 [kchmviewer⊞■🐧](https://www.ulduzsoft.com/linux/kchmviewer/) [GitHub](https://github.com/gyunaev/kchmviewer)
 
-## File Analysis - Multiple
+## Multiple file analysis
 
 Comparisons:  
 [Meld⊞■🐧🤖](https://meldmerge.org/) ([GitLab](https://gitlab.gnome.org/GNOME/meld))
@@ -32,7 +32,7 @@ Comparisons:
 Folder comparison:  
 [Defuse Script for Comparing Folders and Validating Backups (Ruby)■](https://defuse.ca/backup-verify-script.htm)
 
-## File Search
+## File search
 
 Launcher program:  
 [Alfred⌘](https://www.alfredapp.com/),
@@ -55,7 +55,7 @@ Shortcuts:
 Removable media:  
 [Virtual Volumes View⊞■⌘🐧](http://vvvapp.sourceforge.net/) ([SourceForge](https://sourceforge.net/projects/vvvapp/))
 
-## Modifying Files
+## Modifying files
 
 File conversion:  
 [Convertio☁🔌](https://convertio.co/)
@@ -80,7 +80,8 @@ Batch merging/diff:
 File compression:  
 [7-Zip⊞](https://www.7-zip.org/) ([SourceForge](https://sourceforge.net/projects/sevenzip/)),
 [bzip2](https://sourceware.org/bzip2/) ([Git](https://sourceware.org/git/bzip2.git)),
-[PeaZip⊞■🐧](https://peazip.github.io/) ([GitHub](https://github.com/peazip/PeaZip))
+[PeaZip⊞■🐧](https://peazip.github.io/) ([GitHub](https://github.com/peazip/PeaZip)),
+[P7ZIP🐧](https://p7zip.sourceforge.net/)
 
 File Splitting:  
 ~~[KFK⊞■](https://kcsoftwares.com/?kfk)~~ site shut down

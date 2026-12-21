@@ -138,7 +138,8 @@ Google email inspection:
 [Buzzglobe.com](https://buzzglobe.com/),
 [Namech_k☁](https://namechk.com/),
 [Search People](https://www.search-people.online/),
-[Social Searcher](https://www.social-searcher.com/)
+[Social Searcher](https://www.social-searcher.com/),
+[WhatsMyName Web](https://whatsmyname.app/)
 
 Username search:  
 [analyzeid's Username Checker](https://analyzeid.com/username/),

@@ -100,6 +100,9 @@ Affordable, decent-coverage MVNO$:
 [Mint Mobile](https://www.mintmobile.com/),
 [US Mobile](https://www.usmobile.com/)
 
+Privacy-focused MVNO$:  
+[Brax sim unlisted](https://braxsim.brax.me/)
+
 ### L1 Physical: cabled
 
 Cabled Providers:  

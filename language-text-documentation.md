@@ -1,6 +1,9 @@
 
 # Tools for writing technical documentation
 
+[awesome-technical-writing💩](https://github.com/BolajiAyodeji/awesome-technical-writing),
+[technical-writing-resources💩](https://github.com/dharmelolar/technical-writing-resources)
+
 ## Inspiration
 
 Email copy:  
@@ -49,3 +52,12 @@ GitHub wiki to PDF:
 
 Changelog parser:  
 [changelog-parser(NodeJS)](https://github.com/hypermodules/changelog-parser)
+
+## Learning
+
+Guides:  
+[Write the Docs' software documentation guide](https://www.writethedocs.org/guide/)
+
+## Documentation community
+
+[Write the Docs](https://www.writethedocs.org/)

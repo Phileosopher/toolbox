@@ -67,6 +67,9 @@ GUI-based text extraction:
 [TextSnatcher🐧](https://textsnatcher.rf.gd/) ([Github](https://github.com/RajSolai/TextSnatcher)),
 [WindowTextExtractor⊞](https://github.com/AlexanderPro/WindowTextExtractor)
 
+Image to braille:  
+[Image-to-Braille](https://505e06b2.github.io/Image-to-Braille/) ([GitHub](https://github.com/505e06b2/Image-to-Braille))
+
 ### Document scanners
 
 [iSolid Apps⌘🍎](https://www.isolidapps.com/),
@@ -85,6 +88,7 @@ Barcode generator:
 [Zint Barcode Generator⊞■](https://sourceforge.net/projects/zint/)
 
 QR generator:  
+[Just a QR Code☁](https://justaqrcode.com/),
 [Make a QR code☁](https://qr-code-generator.think.somethingorotherwhatever.com/),
 [Marko Denic's QR code generator☁](https://markodenic.com/tools/qr-code-generator/),
 [WebBrowserTools' QR Code Generator☁](https://webbrowsertools.com/qrcode-generator/)

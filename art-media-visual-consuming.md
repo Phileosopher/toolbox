@@ -1,7 +1,7 @@
 
-# Tools for wrangling lots of visual information
+# Tools for consuming visual information
 
-## Media Libraries
+## Media libraries and viewers
 
 [Jellyfin🐧](https://jellyfin.org/) (([GitHub](https://github.com/jellyfin/jellyfin))with [awesome-jellyfin](https://github.com/awesome-jellyfin/awesome-jellyfin) and [jellyfin-mpv-shim](https://github.com/jellyfin/jellyfin-mpv-shim)),
 [OSMC](https://osmc.tv/) ([GitHub](https://github.com/osmc/osmc)),
@@ -22,20 +22,34 @@ Comics/Manga:
 [HakuNeko](https://hakuneko.download/) ([GitHub](https://github.com/manga-download/hakuneko)),
 [Kotatsu🤖](https://kotatsu.app/) ([GitHub](https://github.com/KotatsuApp/Kotatsu/) and [F-Droid](https://f-droid.org/packages/org.koitharu.kotatsu/)),
 [Nekome](https://github.com/Chesire/Nekome),
+[Paperback🍎](https://paperback.moe/) ([GitHub](https://github.com/paperback-ios/app))
 [YACReader](https://www.yacreader.com/) ([GitHub](https://github.com/YACReader/yacreader))
 
-## Image Viewers
+## Streaming video sharing
+
+NOTE: more in [specific social networks](cs-networks-social-specific.md)
+
+Watch party platforms:  
+[Metastream](https://getmetastream.com/),
+[Scener](https://www.scener.com/),
+[StreamPlay](https://streamplay.to/),
+[sync(JS)](https://github.com/calzoneman/sync),
+[synclounge⇉](https://github.com/synclounge/synclounge),
+[Teleparty](https://www.teleparty.com/),
+[Watch2Gether](https://w2g.tv/en/)
+
+## Image viewers
 
 Image viewers:  
 [XnView⊞■⌘🐧](https://www.xnview.com/),
 [IrfanView⊞■](https://www.irfanview.com/)
 
-## Image Search
+## Image search
 
 Search by image:  
 [Google's Reverse Image Search(camera icon)🧛](https://images.google.com/)
 
-## Image Download
+## Image download
 
 [Downloader.la](https://downloader.la/)
 
@@ -45,7 +59,7 @@ Image galleries:
 Maximum-zoomed images:  
 [Dezoomify](https://dezoomify.ophir.dev/)
 
-## Video/Audio Player
+## Video/audio player
 
 Audio/video player:  
 [VLC⊞■⌘🐧🍎🤖](https://www.videolan.org/vlc/) ([GitHub](https://github.com/videolan/vlc)),
@@ -54,7 +68,7 @@ Audio/video player:
 Audio/video player - plugin-friendly:  
 [WACUP⊞■](https://getwacup.com/)
 
-## Video/Audio Download
+## Video/audio download
 
 Online videos:  
 [KeepVid☁](https://keepvid.com/),
@@ -70,13 +84,13 @@ YouTube videos:
 TikTok content:  
 [tiktok-scraper](https://github.com/drawrowfly/tiktok-scraper)
 
-## Video Search
+## Video search
 
 Flash content:  
 [Flashpoint Archive](https://flashpointarchive.org/) [GitHub](https://github.com/FlashpointProject?q=&type=all&language=&sort=stargazers),
 [FlashMuseum☁](https://flashmuseum.org/)
 
-## Streaming Video Search
+## Streaming video search
 
 [JustWatch](https://www.justwatch.com/),
 [Movie of the Night](https://www.movieofthenight.com/),
@@ -134,5 +148,5 @@ Database - Disney+:
 Availability by country:  
 [Streaming Availability API🔌⦿](https://www.movieofthenight.com/about/api)
 
-Popular movies list API:  
+Popular movies list API🔌:  
 [popular-movies](https://github.com/sjlu/popular-movies) ([dataset](https://popular-movies-data.stevenlu.com/movies.json))

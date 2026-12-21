@@ -15,10 +15,14 @@ Torah/Bible study websites:
 [Study Bible](https://studybible.info/)
 
 Torah/Bible study software:  
-[The SWORD Project☁⊞■⌘🐧🍎🤖⇉](https://crosswire.org/sword/index.jsp) (additional content at [BibleSupport.com](http://www.biblesupport.com/)),
 [AndBible🤖](https://f-droid.org/packages/net.bible.android.activity/),
+[Ezra Bible App⊞■🐧](https://ezrabibleapp.net/) ([GitHub](https://github.com/ezra-bible-app/ezra-bible-app)),
 [The Light🤖](https://f-droid.org/packages/org.hlwd.bible/),
-[Ezra Bible App⊞■🐧](https://ezrabibleapp.net/) ([GitHub](https://github.com/ezra-bible-app/ezra-bible-app))
+[Put God First🍎](https://apps.apple.com/us/app/put-god-first-bible-focus/id6759613793)
+
+Torah/Bible study software - plugins:  
+[The SWORD Project☁⊞■⌘🐧🍎🤖⇉](https://crosswire.org/sword/index.jsp),
+[BibleSupport.com](http://www.biblesupport.com/)
 
 Daily devotionals:  
 [Heartlight](https://www.heartlight.org/),

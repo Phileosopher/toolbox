@@ -5,7 +5,13 @@
 [The Hello World Collection](http://helloworldcollection.de/),
 [helloworlds](https://github.com/forkingachild/helloworlds)
 
+Cell management - Julia/Python/R:  
+[Project Jupyter](https://jupyter.org/)
+
 ## Learning and quick-reference
+
+Style guides:  
+[Google Style Guides](https://google.github.io/styleguide/)
 
 Cheat sheets💩:  
 [Awesome Cheatsheets](https://lecoupa.github.io/awesome-cheatsheets/) ([GitHub](https://github.com/LeCoupa/awesome-cheatsheets)),

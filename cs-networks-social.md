@@ -36,3 +36,8 @@ Automatic data opt-out:
 Streaming services:  
 [NewPipe🤖](https://newpipe.net/),
 [PipePipe🤖](https://codeberg.org/NullPointerException/PipePipe)
+
+## Learning
+
+Appropriate conduct:  
+[RFC 1855 - Netiquette Guidelines](https://datatracker.ietf.org/doc/html/rfc1855)

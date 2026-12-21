@@ -62,12 +62,16 @@ Remove backgrounds:
 [SocialBook Video Background Remover🎰](https://socialbook.io/remove-video-background),
 [Unscreen☁🔌](https://www.unscreen.com/)
 
+Video compression:  
+[8mb.video☁](https://8mb.video/)
+
 ## File Conversions
 
 [Hybrid](https://www.selur.de/)
 
 Video transcoder:  
 [DamnVid⊞■](https://damnvid.en.softonic.com/),
+[Freemake's Video Converter☁](https://www.freemake.com/free_video_converter),
 [HandBrake⊞⌘🐧](https://handbrake.fr/) ([GitHub](https://github.com/HandBrake/HandBrake)),
 [TEncoder Video Converter⊞■](https://www.fosshub.com/TEncoder-Video-Converter.html),
 [Any Video Converter⊞⌘](https://www.anvsoft.com/any-video-converter-free.html),

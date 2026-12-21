@@ -1,8 +1,13 @@
 
-# Tools for the programming language Python🐍
+# Tools for the Python programming language🐍
 
 Package manager:  
 [pip](https://pypi.org/project/pip/)
+
+Python-tailored IDE:  
+[PyCharm$](https://www.jetbrains.com/pycharm/),
+[Spyder](https://www.spyder-ide.org/) ([GitHub](https://github.com/spyder-ide/spyder)),
+[Thonny](https://thonny.org/) ([GitHub](https://github.com/thonny/thonny/))
 
 ## Learning
 
@@ -53,7 +58,7 @@ Tkinter wrapper:
 Tkinter themes:  
 [sv-ttk](https://pypi.org/project/sv-ttk/) ([GitHub](https://github.com/rdbende/Sun-Valley-ttk-theme))
 
-## Testing/Debugging
+## Testing/debugging
 
 [Ruff](https://docs.astral.sh/ruff/)
 
@@ -73,3 +78,9 @@ Python calculations to rendered LaTeX:
 
 Python-based OS:  
 [snakeware](https://github.com/joshiemoore/snakeware)
+
+Comments enhancement:  
+[better-comments(VSCode)](https://github.com/aaron-bond/better-comments)
+
+Documentation generator:  
+[autoDocstring(VSCode)](https://github.com/NilsJPWerner/autoDocstring)

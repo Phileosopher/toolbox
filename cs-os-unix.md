@@ -106,6 +106,9 @@ Full customizability - Gentoo variants:
 [Calculate Linux](https://www.calculate-linux.org/),
 [Redcore Linux](https://redcorelinux.org/)
 
+Keypad phone OS:  
+[KaiOS](https://kaiostech.com/)
+
 There are more [web dev](cs-software-webdev.md) and [PenTesting](cs-infosec-pentest.md) distros as well.
 
 ## Config files and scripting
@@ -191,6 +194,7 @@ Desktop shortcuts:
 News outlets:  
 [9to5Linux](https://9to5linux.com/),
 [Linux Journal](https://www.linuxjournal.com/),
+[Linux Stans - Content by Linux Stans for Everyone](https://linuxstans.com/),
 [LXer](https://lxer.com/),
 [Tux Machines](https://news.tuxmachines.org/)
 

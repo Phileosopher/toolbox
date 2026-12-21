@@ -28,6 +28,9 @@ PDF to JPG:
 PDF to markdown text:  
 [PDF to Markdown☁](https://pdf2md.morethan.io/)
 
+PDF rendering library:  
+[Poppler](https://poppler.freedesktop.org/) ([GitLab](https://gitlab.freedesktop.org/poppler/poppler))
+
 RTF to multiple:  
 [UnRTF🐧□🆓](https://www.gnu.org/software/unrtf/)
 

@@ -1,7 +1,12 @@
 
-# Tools for the programming language PHP
+# Tools for the PHP programming language
 
 [awesome-php💩](https://github.com/ziadoz/awesome-php)
+
+PHP-tailored IDE:  
+[PhpStorm](https://www.jetbrains.com/phpstorm/) (with [awesome-phpstorm](https://github.com/WyriHaximus/awesome-phpstorm))
+
+## Learning
 
 Cheat sheets:  
 [PHP Cheatsheets](https://phpcheatsheets.com/),

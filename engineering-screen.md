@@ -62,3 +62,11 @@ EDID data:
 
 Touchscreen touch points:  
 [IsMyTouchScreenOK](https://softwareok.com/?seite=Microsoft%2FIsMyTouchScreenOK)
+
+## Screen community
+
+Repair community:  
+[HDFury.com](https://hdfury.com/)
+
+E-ink community:  
+[E Ink](https://www.eink.com/)

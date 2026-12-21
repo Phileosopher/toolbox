@@ -1,6 +1,9 @@
 
 # Tools for science
 
+Writing:  
+[Awesome Scientific Writing💩](https://writing-resources.github.io/awesome-scientific-writing/) ([GitHub](https://github.com/writing-resources/awesome-scientific-writing))
+
 Check for paper endorsements:  
 [Plaudit⇉](https://plaudit.pub/)
 
@@ -47,4 +50,13 @@ Discussion boards:
 ## Scientific community
 
 Open research:  
-[Authorea](https://www.authorea.com/)
+[Authorea](https://www.authorea.com/),
+[Connected Papers](https://www.connectedpapers.com/)
+
+STEM content and academic papers💩:  
+[Awesome-Reading-List](https://github.com/EanNewton/Awesome-Reading-List),
+[Awesome STEAM](https://awesomesteam.org/) ([GitHub](https://github.com/RahulBirCodes/awesome-steam)),
+[ScienceDirect.com](https://www.sciencedirect.com/)
+
+Science journalism:  
+[ConnectSci News](https://connectsci.au/news)

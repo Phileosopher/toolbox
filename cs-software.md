@@ -16,6 +16,7 @@ Piles of everything💩:
 [Awesome-List](https://github.com/ryparker/Awesome-List),
 [awesome-programming](https://github.com/hardikvasa/awesome-programming),
 [awesome-programmer](https://github.com/dhilipsiva/awesome-programmer),
+[Awesome Repositories](https://awesome-repos.pawel.in/) ([GitHub](https://github.com/pawelborkar/awesome-repos)),
 [awesome_roadmaps](https://github.com/mkassm/awesome_roadmaps),
 [Awesome Resources](https://shahednasser.github.io/awesome-resources/),
 [awesome-resources](https://github.com/meet59patel/awesome-resources),
@@ -24,6 +25,7 @@ Piles of everything💩:
 [Become a Programmer, Motherfucker](http://programming-motherfucker.com/become.html),
 [best-of-generator□](https://github.com/best-of-lists/best-of-generator), [best-of-lists](https://github.com/best-of-lists/best-of),
 [curated-programming-resources](https://github.com/Michael0x2a/curated-programming-resources),
+[dev-stuff](https://github.com/patrykwozinski/dev-stuff),
 [developer-support-group](https://github.com/vaibhav18matere/developer-support-group),
 [generated-awesomeness](https://github.com/orsinium-labs/generated-awesomeness),
 [Helpful-Tech-Resources](https://github.com/lovelacecoding/Helpful-Tech-Resources),
@@ -34,6 +36,7 @@ Piles of everything💩:
 [lists](https://github.com/jnv/lists),
 [p1xt-guides](https://github.com/P1xt/p1xt-guides),
 [Recommendations for Engineers](https://pawelcislo.com/recommendations/) ([GitHub](https://github.com/pyxelr/recommendations-for-engineers)),
+[Resource Base](https://resource-base.com/) ([GitHub](https://github.com/emreerdendev/Resource-Base)),
 [Resource Hub](https://resources.dscvit.com/) ([GitHub](https://github.com/GDGVIT/Resource-Hub))
 [Resources](https://github.com/birdbee44/Resources),
 [resources](https://bycorsanchez.github.io/resources/) ([GitHub](https://github.com/BycorSanchez/resources)),
@@ -140,6 +143,9 @@ Video tutorials:
 
 Example apps:  
 [realworld](https://github.com/realworld-apps/realworld)
+
+Games:  
+[Boot.dev](https://www.boot.dev/)
 
 ## Project naming
 

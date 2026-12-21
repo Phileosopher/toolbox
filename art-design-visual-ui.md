@@ -9,7 +9,9 @@ Curated piles💩:
 [DEVBREAK](https://devbreak.crvx.fr/) ([GitHub](https://github.com/sundowndev/devbreak)),
 [Front End Resources](https://webdevhelp.netlify.app/) ([GitHub](https://github.com/robertmcabee/Front-End-Resources)),
 [frontend-awesome](https://github.com/felipefialho/frontend-awesome),
+[frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks),
 [frontend-development](https://github.com/codingknite/frontend-development),
+[awesome-frontend-resources](https://github.com/baspinarenes/awesome-frontend-resources),
 [frontend-resources](https://github.com/Ashik045/frontend-resources),
 [frontend-tools](https://github.com/gamtiq/frontend-tools),
 [Frontend Resources](https://resourcestack.netlify.app/) ([GitHub](https://github.com/code-architects/frontend-resources)),
@@ -21,10 +23,16 @@ Curated piles💩:
 
 ## Learning
 
+[Front-End-Web-Development-Resources💩](https://github.com/RitikPatni/Front-End-Web-Development-Resources)
+
 Front-end courses:  
 [Frontend mentor](https://frontendmentor.io),
 [HTML Dog](https://www.htmldog.com/),
+[Mozilla's MDN Curriculum](https://developer.mozilla.org/en-US/curriculum/),
 [the odin project](https://www.theodinproject.com)
+
+Games:  
+[css battle](https://cssbattle.dev/)
 
 ## Planning
 
@@ -35,4 +43,5 @@ Checklist:
 ## Inspiration
 
 Front-end web design samples:  
+[Guillaume Gouessan](https://guillaumegouessan.com/),
 [Web Graphic Experiments](https://experiments.p5aholic.me/)

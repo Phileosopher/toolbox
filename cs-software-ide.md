@@ -175,21 +175,6 @@ Web dev tailored:
 Web dev - responsive web design tailored:  
 [Responsively⊞⌘🐧](https://responsively.app/)
 
-### Specific language tailored
-
-JavaScript/TypeScript-tailored:  
-[WebStorm](https://www.jetbrains.com/webstorm/)
-
-PHP-tailored:  
-[PhpStorm](https://www.jetbrains.com/phpstorm/) (with [awesome-phpstorm](https://github.com/WyriHaximus/awesome-phpstorm))
-
-Prolog-tailored:  
-[SWI-Prolog](https://www.swi-prolog.org/) ([online IDE☁](https://swish.swi-prolog.org/) and [GitHub](https://github.com/SWI-Prolog/swish))
-
-Python-tailored:  
-[PyCharm$](https://www.jetbrains.com/pycharm/)
-[Thonny](https://thonny.org/) ([GitHub](https://github.com/thonny/thonny/))
-
 ### Microsoft-tailored
 
 [Visual Studio⊞🧛](https://visualstudio.microsoft.com/),

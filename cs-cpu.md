@@ -1,6 +1,9 @@
 
 # Tools for CPUs and GPUs
 
+CPU architecture fetching:  
+[cpufetch](https://github.com/Dr-Noob/cpufetch)
+
 GPU memory benchmarking:  
 [poclmembench](https://github.com/kruzer/poclmembench)
 

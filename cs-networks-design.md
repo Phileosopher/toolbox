@@ -31,6 +31,7 @@ Tutorials:
 ## Network Layer Stack
 
 Protocol research:  
+[IEEE Xplore](https://ieeexplore.ieee.org/),
 [RFC Editor](https://www.rfc-editor.org/)
 
 E2E encryption:  
@@ -54,11 +55,20 @@ Locally hosted AWS emulator:
 
 ## Hardware
 
-Privacy-respecting network equipment:  
-[Protectli$](https://protectli.com/)
+Privacy-respecting network equipment$:  
+[GL.iNet](https://www.gl-inet.com/),
+[Protectli](https://protectli.com/)
 
 Network router:  
 [Turris🆓$](https://www.turris.com/)
+
+Radio frequency shielding:  
+[EMF Clothing Ltd](https://emfclothing.com/),
+[EMF Protection](https://emf-protection.com/),
+[Faraday](https://shop.faradaydefense.com/),
+[FaradayBags.com](https://faradaybag.com/),
+[MOS Equipment](https://mosequipment.com/),
+[Signals Defense](https://signalsdefense.com/)
 
 ## Computer networking community
 
