@@ -31,5 +31,4 @@ Fitness calculators:
 [Simple Science Fitness](https://ss.fitness/calculators)
 
 Fitness calculators - BMR and TDEE:  
-[Health Vietnam Clinical & Nutrition Calculators☁🔌🆓](https://healthvietnam.com/en/tools) ([GitHub](https://github.com/healthvietnam/healthvietnam.com)),
 [SailRabbit](https://www.sailrabbit.com/bmr/)
