@@ -60,8 +60,11 @@ Meta:
 - 💩 it's a recursed pile of stuff, (presumably) curated by someone else, or it looks badly maintained
 - ~~strikethrough~~ for bad tools, with a clear explanation
 - 🕵️ helps with [trust issues](https://stucky.tech/notes/mind-trust.md)
+- 🎰 machine learning
+- 🧛 [FAANG/Big Tech](adequate.life/big-tech) website or dependent (i.e., Amazon, Facebook, Microsoft)
+  - I [try to avoid these](https://adequate.life/big-tech), but some things aren't avoidable.
 
-Starting platform:
+Starting platform (which can totally be [virtualized](cs-distsys-vm.md)):
 
 - _*_ reference sheet or copy/paste.
 - ☁ browser-based or online-only
@@ -79,7 +82,6 @@ Its convenience/scalability:
   - 🐍 runs with Python
 - 💾 self-hostable, or runs easily in a container
 - 🔌 an affordable/free API, or simply has advertised API documentation
-- 🎰 machine learning
 - ⦿ data-intensive tool
 - 🤝 designed for synergistically actualizing collaboratively (i.e., teamwork)
 
@@ -88,8 +90,6 @@ Its business model:
 - 🆓 or link to GitHub/Sourceforge/GitLab/Codeberg/F-Droid - something like [FLOSS](https://stucky.tech/notes/legal-ip-floss.md)
 - ⬆️ freemium model
 - $ requires paying at least some money
-- 🧛 [FAANG/Big Tech](adequate.life/big-tech) website or dependent (i.e., Amazon, Facebook, Microsoft)
-  - I [try to avoid these](https://adequate.life/big-tech), but some things aren't avoidable.
 
 ## YMMV
 

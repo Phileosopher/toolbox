@@ -15,6 +15,9 @@ Terminal-to-SVG animations:
 
 ## Learning
 
+Games:  
+[Command Challenge!](https://cmdchallenge.com/) ([GitLab](https://gitlab.com/jarv/cmdchallenge))
+
 bash:  
 [An A-Z Index of the Linux command line](https://ss64.com/bash/),
 [The Bash Guide](https://guide.bash.academy/)
@@ -31,3 +34,11 @@ Style definitions:
 
 Tree-shaped visualization of directory structure:  
 [tree🐧](https://linux.die.net/man/1/tree)
+
+### PowerShell
+
+Easier reading:  
+[PSReadLine Module⇉](https://learn.microsoft.com/en-us/powershell/module/psreadline/)
+
+Add file/folder icons:  
+[Terminal-Icons](https://github.com/devblackops/Terminal-Icons)

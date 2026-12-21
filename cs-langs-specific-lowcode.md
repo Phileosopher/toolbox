@@ -1,5 +1,5 @@
 
-# Tools for the low-code programming languages
+# Tools for low-code programming languages
 
 No-code services:  
 [AppMaster⬆️](https://appmaster.io/),

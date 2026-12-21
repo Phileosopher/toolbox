@@ -46,8 +46,13 @@ Messaging client:
 [Telegram⊞⌘🐧🍎🤖](https://telegram.org/)
 
 Messaging client - hyper-secure🕵️:  
+[AWS Wickr🧛](https://aws.amazon.com/wickr/),
+[Session](https://getsession.org/) ([GitHub](https://github.com/session-foundation)),
 [Signal⊞⌘🐧🍎🤖](https://signal.org/) ([GitHub](https://github.com/signalapp/Signal-Desktop)),
-[Wire](https://wire.com/en/)
+[Threema](https://threema.com/en) ([GitHub](https://github.com/threema-ch)),
+[Tox⊞⌘🐧🤖■](https://tox.chat/index.html) ([GitHub](https://github.com/TokTok/c-toxcore)),
+[Wire](https://wire.com/) ([GitHub](https://github.com/wireapp/wire)),
+~~[Zoom's Keybase](https://keybase.io/)~~ affiliated with China
 
 SMS messaging on PC:  
 [DesktopSMS⊞🤖](https://www.desktopsms.net/)

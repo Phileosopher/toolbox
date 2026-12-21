@@ -4,6 +4,9 @@
 Quick geolocation coordinates:  
 [Quick geolocation search](https://cybdetective.com/quickgeolocationsearch.html)
 
+Quick-reference/gazetteer:  
+[GeoNames](https://www.geonames.org/)
+
 Random geolocation generator:  
 [Comment Picker's Country☁](https://commentpicker.com/random-country-generator.php)
 [Random.org's Geographic Coordinates☁](https://www.random.org/geographic-coordinates/),
@@ -77,6 +80,9 @@ Lat/Long to UTM:
 
 Distance calculator:  
 [Mapping and Distance Tools](https://www.acscdg.com/)
+
+Path visualization from Google Earth⇉:  
+[GE-Path for Google Earth](https://www.sgrillo.net/googleearth/gepath.htm)
 
 GPS visualization from GPX/TCX files:  
 [GPS Visualizer☁](https://www.gpsvisualizer.com/)

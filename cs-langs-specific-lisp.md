@@ -1,5 +1,5 @@
 
-# Tools for Lisp and its dialects
+# Tools for the Lisp programming language and its dialects
 
 ## Specific dialects
 

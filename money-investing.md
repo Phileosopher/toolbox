@@ -1,6 +1,8 @@
 
 # Tools for investing
 
+[awesome-investing💩](https://github.com/romainsimon/awesome-investing)
+
 ## Learning Platforms
 
 [Investopedia](https://www.investopedia.com/)
@@ -64,6 +66,12 @@ Micro-investing:
 [M1☁](https://m1.com/)
 
 ## Positions
+
+Stocks:  
+[Beanvest](https://beanvest.com/)
+
+Stocks - high short interest:  
+[High Short Interest Stocks](https://www.highshortinterest.com/)
 
 Inflation calculator (USD):  
 [Inflation Calculator](https://www.usinflationcalculator.com/)

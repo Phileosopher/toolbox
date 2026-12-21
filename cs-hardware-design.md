@@ -39,7 +39,7 @@ Circuit simulator - 3D design:
 VLSI design:  
 [Coriolis VLSI CAD Tools](http://coriolis.lip6.fr/)
 
->100nm IC processes:  
+100nm+ IC processes:  
 [Luna](https://www.asicsforthemasses.com/) ([GitHub](https://github.com/asicsforthemasses)),
 [Mosaic](https://nyancad.github.io/Mosaic/) ([GitHub](https://github.com/NyanCAD/Mosaic)),
 [SkyWater SKY130 PDK🧛](https://skywater-pdk.readthedocs.io/en/main/) ([GitHub](https://github.com/google/skywater-pdk))

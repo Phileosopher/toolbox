@@ -8,8 +8,11 @@ Typing test:
 Website timer:  
 [Intention⇉](https://addons.mozilla.org/en-US/firefox/addon/intention/)
 
-Seat cushion:  
+Seat cushion$:  
 [BackJoy](https://www.backjoy.com/)
+
+Desk improvement$:  
+[DeskSpacing](https://deskspacing.com/)
 
 ## OS Tweaks
 

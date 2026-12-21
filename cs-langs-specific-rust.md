@@ -1,5 +1,5 @@
 
-# Tools for the programming language Rust
+# Tools for the Rust programming language
 
 Possible projects/practice💩:  
 [not-yet-awesome-rust](https://github.com/not-yet-awesome-rust/not-yet-awesome-rust)

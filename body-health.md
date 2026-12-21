@@ -89,6 +89,9 @@ High-end hearing aids:
 Clinical trials:  
 [ClinicalTrials.gov](https://clinicaltrials.gov/)
 
+Clinical trials:  
+[ClinicalTrials.gov](https://clinicaltrials.gov/)
+
 Medical fraternity search engine:  
 [googleMT](https://www.googlemt.com/),
 [LookForMedical](https://lookformedical.com/en),
@@ -117,7 +120,7 @@ Medical papers - health research papers:
 Testing different results' variance:  
 [Your results may vary: the imprecision of medical measurements](https://www.bmj.com/content/368/bmj.m149/rr-8)
 
-## Disease Research
+## Disease research
 
 Rare disease search:  
 [FindZebra](https://findzebra.com/)
@@ -128,7 +131,7 @@ Disease tracking:
 Vaccine adverse event tracking:  
 [OpenVAERS](https://www.openvaers.com/)
 
-## Drug Research
+## Drug research
 
 Drug information:  
 [DrugBank (with login)](https://go.drugbank.com/),
@@ -143,13 +146,13 @@ Drug shortages:
 Psychedelics:  
 [awesome-psychedelics](https://github.com/kianenigma/awesome-psychedelics)
 
-## Medical Providers
+## Medical providers
 
 Doctor search:  
 [Healthgrades](https://www.healthgrades.com/),
 [Zocdoc](https://www.zocdoc.com/)
 
-## Disability Assistance
+## Disability assistance
 
 Human guides:  
 [Be My Eyes🍎🤖](https://www.bemyeyes.com/)
@@ -157,7 +160,7 @@ Human guides:
 Nursing home research:  
 [ProPublica's nursing home affiliated entities](https://projects.propublica.org/nursing-homes/affiliate)
 
-## Health Datasets
+## Health datasets
 
 [HealthData.gov](https://healthdata.gov/),
 [medical-datasets](https://github.com/adalca/medical-datasets)

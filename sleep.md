@@ -13,3 +13,6 @@ Circadian rhythm-based lighting:
 
 Pillow alternatives:  
 [Instinctive sleeping and resting postures*](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1119282/)
+
+Blue light screen filter:  
+[red-moon🤖](https://github.com/LibreShift/red-moon)

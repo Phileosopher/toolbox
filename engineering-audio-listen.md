@@ -30,6 +30,7 @@ Music recognition - singing association:
 Podcast management:  
 [gpodder.net⊞■⌘🐧🍎🤖⇉☁](https://gpodder.net/),
 [Juice⊞■⌘🐧](https://juicereceiver.sourceforge.net/),
+[Player FM🍎🤖](https://player.fm/),
 [Pocket Casts🍎🤖](https://pocketcasts.com/)
 
 Audiobook management:  

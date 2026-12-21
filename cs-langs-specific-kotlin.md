@@ -1,5 +1,5 @@
 
-# Tools for the programming language Kotlin
+# Tools for the Kotlin programming language
 
 [Kotlin Programming Language](https://kotlinlang.org/) ([GitHub](https://github.com/JetBrains/kotlin))
 

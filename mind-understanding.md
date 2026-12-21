@@ -1,5 +1,5 @@
 
-# Tools for gaining understanding
+# General tools for gaining understanding
 
 More in [note-taking](mind-memory-notes.md)
 
@@ -18,7 +18,7 @@ Open media - piracy resources💩:
 
 Book search/archive:  
 [Amazon.com Free Kindle Books🧛](https://www.amazon.com/b?node=20102661011),
-[Anna's Archive](https://annas-archive.org/),
+[Anna's Archive Mirror Index](https://annas-archive.info/),
 [Google Books🧛](https://books.google.com/),
 [HathiTrust Digital Library](https://www.hathitrust.org/),
 [Memory of the World Library](https://library.memoryoftheworld.org/),
@@ -26,6 +26,7 @@ Book search/archive:
 [OceanofPDF](https://oceanofpdf.com/),
 [PDF Room](https://pdfroom.com/),
 [UPenn's The Online Books Page](https://onlinebooks.library.upenn.edu/),
+[WeLib](https://welib.gl/),
 [Wikibooks](https://en.wikibooks.org/wiki/Main_Page)
 
 Public domain content:  
@@ -96,9 +97,12 @@ Enhanced Wikipedia search:
 
 ## Formalized systems
 
-MOOCs/courses/tutorials:  
+Courses and tutorials:  
 [MOOC List](https://www.mooc-list.com/),
 [MIT OpenCourseWare](https://ocw.mit.edu/search/)
+
+Courses and tutorials - certifications:  
+[PanX Awesome Certificates](https://panx.io/awesome-certificates/) ([GitHub](https://github.com/PanXProject/awesome-certificates))
 
 ## Holistic understanding
 

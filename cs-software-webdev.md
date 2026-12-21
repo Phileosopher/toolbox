@@ -15,14 +15,17 @@ Curated piles💩:
 
 ## Learning
 
-Tutorials/courses:  
+Checklists and roadmaps💩:  
+[Learn-Web-Development-Checklist](https://github.com/shrutikapoor08/Learn-Web-Development-Checklist)
+
+Tutorials and courses:  
 [fullstack open](https://fullstackopen.com/en/),
 [guru99](https://www.guru99.com/),
 [W3Schools](https://www.w3schools.com/),
 [web.dev](https://web.dev/)
 
-Games:  
-[css battle](https://cssbattle.dev/)
+Built-in browser features:  
+[browser-2020](https://github.com/luruke/browser-2020)
 
 ## Site inspection
 
@@ -253,6 +256,17 @@ Search engine:
 
 JS tester:  
 [Java Tester Website's JavaScript Tester☁](https://javatester.org/javascript.html)
+
+### App conversion/development
+
+Smart TV apps:  
+[awesome-smart-tv💩](https://github.com/vitalets/awesome-smart-tv)
+
+Smart TV apps - Android TV:  
+[tv-samples💩](https://github.com/android/tv-samples)
+
+Smart TV apps - Amazon Firestick:  
+[firestick-loader💩](https://github.com/esc0rtd3w/firestick-loader)
 
 ## 7: Domains
 

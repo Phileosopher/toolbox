@@ -1,7 +1,7 @@
 
 # Tools for creating 3-dimensional elements
 
-Note: more in [game development](cs-software-gamedev.md)
+Note: more in [game development](cs-software-gamedev.md), [printers](engineering-printers.md), and [3D assets](art-media-visual-3d.md)
 
 [Autodesk Tinkercad](https://www.tinkercad.com/),
 [Blender⊞■⌘🐧🆓](https://www.blender.org/),
@@ -74,21 +74,6 @@ Design software:
 [EyeJack Creator](https://creator.eyejackapp.com/),
 [Halo AR🍎🤖](https://haloar.app/),
 [MyWebAR](https://mywebar.com/)
-
-## 3D Printing
-
-CAD:  
-[UltiMaker Cura](https://ultimaker.com/software/ultimaker-cura/) ([GitHub](https://github.com/Ultimaker/Cura))
-
-Slicer:  
-[KISSlicer](https://www.kisslicer.com/),
-[Raise3D](https://www.raise3d.com/ideamaker/),
-[Repetier Software](https://www.repetier.com/) ([GitHub](https://github.com/repetier/Repetier-Firmware)),
-[Slic3r](https://slic3r.org/) ([GitHub](https://github.com/slic3r/Slic3r))
-
-Cloud management/web interface:  
-[3DPrinterOS](https://www.3dprinteros.com/),
-[OctoPrint](https://octoprint.org/) ([GitHub](https://github.com/OctoPrint/OctoPrint))
 
 ## Very Specific Needs
 
