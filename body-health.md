@@ -1,7 +1,10 @@
 
 # Tools for health issues
 
-Large  health organizations:  
+[awesome-health💩](https://github.com/lalaithan/awesome-health),
+[awesome-healthcare💩](https://github.com/kakoni/awesome-healthcare)
+
+Large health organizations:  
 [Centers for Disease Control and Prevention](https://www.cdc.gov/index.html),
 [Department of Health & Human Services](https://www.hhs.gov/),
 [National Institutes of Health](https://www.nih.gov/)
@@ -12,17 +15,55 @@ CPAP data:
 Vision Test:  
 [WebBrowserTools' Vision Test☁](https://webbrowsertools.com/vision-test/)
 
+## Personal health tracking
+
+[Health Vietnam Clinical & Nutrition Calculators💩☁🔌🆓](https://healthvietnam.com/en/tools) ([GitHub](https://github.com/healthvietnam/healthvietnam.com)),
+
+Hearing test:  
+[hEARtest](https://f-droid.org/packages/org.woheller69.audiometry/) ([GitHub](https://github.com/woheller69/audiometry))
+
+Heartbeat measurement:  
+[HeartBeat🤖](https://f-droid.org/packages/eu.berdosi.app.heartbeat/) ([GitHub](https://github.com/berdosi/HeartBeat))
+
+Medication reminder:  
+[MedTimer🤖](https://f-droid.org/packages/com.futsch1.medtimer/) ([GitHub](https://github.com/Futsch1/medTimer))
+
+Medication journal:  
+[Chemdiary](https://chemdiary.com/)
+
+Menstruation tracker:  
+[drip🤖](https://dripapp.org/) ([GitHub](https://gitlab.com/bloodyhealth/drip)),
+[Lady Log🤖](https://play.google.com/store/apps/details?id=earlyowlsoftware.justme.justme)
+
+## Personal health diagnosis
+
+Pain symptom analysis:  
+[PainSpot](https://www.painspot.com/)
+
+Migraine tracking:  
+[Headi🤖](https://f-droid.org/packages/com.headi.app/) ([GitHub](https://github.com/MrReSc/Headi)),
+[Migraine Log](https://migrainelog.zerodogg.org/) ([Codeberg](https://codeberg.org/mglog/MigraineLog))
+
 ## Affordable healthcare$
 
 Healthcare service cost comparison:  
 [Clear Health Costs☁](https://clearhealthcosts.com/),
-[Healthcare Bluebook☁](https://www.healthcarebluebook.com/explore-home/)
+[Healthcare Bluebook☁](https://www.healthcarebluebook.com/explore-home/),
+[OpenPayments](https://openpaymentsdata.cms.gov/)
 
 Drug price comparison:  
 [Mark Cuban Cost Plus Drug Company☁](https://costplusdrugs.com/)
 
-Heart rate sensor:  
-[Polar H10](https://www.polar.com/us-en/sensors/h10-heart-rate-sensor/)
+Healthcare comparison:  
+[Health Sherpa☁](https://www.healthsherpa.com/),
+[Healthcare Compare☁](https://healthcarecomps.com/)
+
+Healthcare crowdfunding (health insurance alternative):  
+[Christian Healthcare Ministries](https://chministries.org/),
+[CrowdHealth](https://www.joincrowdhealth.com/),
+[Medi-Share](https://www.medishare.com/)
+
+### Specific independent healthcare$
 
 Eyewear:  
 [Warby Parker☁](https://www.warbyparker.com/),
@@ -31,22 +72,22 @@ Eyewear:
 Dental mouth guards:  
 [Sentinel Mouthguards](https://sentinelmouthguards.com/)
 
-Healthcare comparison:  
-[Health Sherpa☁](https://www.healthsherpa.com/),
-[Healthcare Compare☁](https://healthcarecomps.com/)
+Glucose monitor:  
+[Dexcom Stelo Biosensor](https://www.stelo.com/buy-stelo-one-time)
 
-High-end hearing aids:  
-[Jabra Enhance](https://www.jabraenhance.com/)
+Heart rate sensor:  
+[Polar H10](https://www.polar.com/us-en/sensors/h10-heart-rate-sensor/)
 
 Lab tests:  
 [Testing.com*](https://www.testing.com/)
 
-Healthcare crowdfunding (health insurance alternative):  
-[Christian Healthcare Ministries](https://chministries.org/),
-[CrowdHealth](https://www.joincrowdhealth.com/),
-[Medi-Share](https://www.medishare.com/)
+High-end hearing aids:  
+[Jabra Enhance](https://www.jabraenhance.com/)
 
-## Medical Research
+## Medical research
+
+Clinical trials:  
+[ClinicalTrials.gov](https://clinicaltrials.gov/)
 
 Medical fraternity search engine:  
 [googleMT](https://www.googlemt.com/),
@@ -113,10 +154,8 @@ Doctor search:
 Human guides:  
 [Be My Eyes🍎🤖](https://www.bemyeyes.com/)
 
-## Medication Routine
-
-Medication reminder:  
-[MedTimer🤖](https://f-droid.org/packages/com.futsch1.medtimer/) ([GitHub](https://github.com/Futsch1/medTimer))
+Nursing home research:  
+[ProPublica's nursing home affiliated entities](https://projects.propublica.org/nursing-homes/affiliate)
 
 ## Health Datasets
 
