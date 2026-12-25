@@ -12,6 +12,7 @@ Social network topic search:
 
 Account deleter:  
 [Account Killer☁](https://www.accountkiller.com/en/popular),
+[Just Delete Me](https://backgroundchecks.org/justdeleteme/) ([GitHub](https://github.com/justdeleteme/justdelete.me)),
 [Own Your Data☁](https://yourdigitalrights.org/)
 
 Information-gathering opt-out:  

@@ -17,7 +17,7 @@ Vision Test:
 
 ## Personal health tracking
 
-[Health Vietnam Clinical & Nutrition Calculators💩☁🔌🆓](https://healthvietnam.com/en/tools) ([GitHub](https://github.com/healthvietnam/healthvietnam.com)),
+[Health Vietnam Clinical & Nutrition Calculators💩☁🔌🆓](https://healthvietnam.com/en/tools) ([GitHub](https://github.com/healthvietnam/healthvietnam.com))
 
 Hearing test:  
 [hEARtest](https://f-droid.org/packages/org.woheller69.audiometry/) ([GitHub](https://github.com/woheller69/audiometry))

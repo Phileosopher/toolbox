@@ -60,7 +60,7 @@ Meta:
 - 💩 it's a recursed pile of stuff, (presumably) curated by someone else, or it looks badly maintained
 - ~~strikethrough~~ for bad tools, with a clear explanation
 - 🕵️ helps with [trust issues](https://stucky.tech/notes/mind-trust.md)
-- 🎰 machine learning
+- 🎰 machine learning//AI
 - 🧛 [FAANG/Big Tech](adequate.life/big-tech) website or dependent (i.e., Amazon, Facebook, Microsoft)
   - I [try to avoid these](https://adequate.life/big-tech), but some things aren't avoidable.
 

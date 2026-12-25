@@ -4,6 +4,7 @@
 ## Salary Data
 
 [Adecco Salary and Pay Rate Calculator](https://www.adeccousa.com/resources/salary-calculator/),
+[Blind's Salary Database](https://www.teamblind.com/salary),
 [CareerBliss' Salary Data](https://www.careerbliss.com/salary),
 [The Experteer Salary Calculator](https://us.experteer.com/salary_calculator),
 [Glassdoor Company Salaries](https://www.glassdoor.com/Salaries/index.htm),
@@ -26,3 +27,6 @@ Tech industry:
 
 Executives:  
 [AFL-CIO's Executive Paywatch](https://aflcio.org/paywatch/highest-paid-ceos)
+
+H1B visa database:  
+[H1B Database](https://h1bdata.info/)

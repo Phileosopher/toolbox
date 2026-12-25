@@ -81,6 +81,14 @@ Money:
 [Braid☁](https://braid.co/),
 [Privacy☁](https://privacy.com/)
 
+Mass text messages:  
+[1S2U](https://1s2u.com/),
+[Esendex](https://www.esendex.com/),
+[SendSMSnow](https://www.sendsmsnow.com/),
+[SimpleTexting](https://simpletexting.com/),
+[SMS Center](https://smsc.ru/),
+[TextAnywhere](https://www.textanywhere.com/)
+
 ## Image files
 
 Remove metadata:🕵️  

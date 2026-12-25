@@ -154,7 +154,10 @@ Name generators:
 [Eposic Generators☁](https://www.trollmystic.com/pub/category/generators/),
 [Fantasy name generators☁](https://www.fantasynamegenerators.com/),
 [Fantasy Name Generator☁](https://donjon.bin.sh/fantasy/name/),
+[List of Random Names](https://listofrandomnames.com/),
 [Mithril & Mages☁](https://www.mithrilandmages.com/),
+[NameGenerators.com💩](https://namegenerators.com/),
+[Online Name Generator](https://online-generator.com/),
 [RanGen☁](https://www.rangen.co.uk/),
 [Serendipity☁](https://nine.frenchboys.net/),
 [Seventh Sanctum☁](https://www.seventhsanctum.com/)

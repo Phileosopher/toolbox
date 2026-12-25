@@ -6,8 +6,14 @@ Piles of tools💩:
 
 ## Research and ideas
 
+Idea generator/database:  
+[10words](https://10words.io/),
+[Entrepreneur magazine's Business Ideas](https://www.entrepreneur.com/businessideas),
+[random startup generator](https://tiffzhang.com/startup/index.html)
+
 Existing successful startups:  
-[Profit Hunt](https://profithunt.co/)
+[Profit Hunt](https://profithunt.co/),
+[Starter Story](https://www.starterstory.com/)
 
 Regional businesses:  
 [Yelp](https://www.yelp.com/)
@@ -27,6 +33,11 @@ Existing patents:
 Expiring patents:  
 [PatentsExpiringToday.com☁](https://patentsexpiringtoday.com/)
 
-## Entrepreneur News
+## Entrepreneur community
 
+[Entrepreneur](https://www.entrepreneur.com/),
 [Inc.](https://www.inc.com/)
+
+Trend trackers:  
+[Springwise](https://springwise.com/),
+[TrendWatching](https://www.trendwatching.com/)

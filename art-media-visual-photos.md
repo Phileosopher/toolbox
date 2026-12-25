@@ -64,6 +64,9 @@ Furniture:
 African:  
 [Iwaria](https://iwaria.com/)
 
+Animals:  
+[Owls in Towels](https://owlsintowels.org/)
+
 Astronomy:  
 [NASA's Astronomy Picture of the Day Archive](https://science.nasa.gov/apod/archive/),
 [Official SpaceX Photos](https://www.flickr.com/photos/spacex/)

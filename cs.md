@@ -8,6 +8,7 @@
 [Computer-Science-Resources](https://github.com/the-akira/Computer-Science-Resources),
 [computer-science-resources](https://github.com/MusaAkyuz/Computer-Science-Resources),
 [learning](https://github.com/amitness/learning),
+[my-cs-degree](https://github.com/logancyang/my-cs-degree),
 [programming-math-science](https://github.com/bobeff/programming-math-science),
 [University of London's REPL](https://world-class.github.io/REPL/) ([GitHub](https://github.com/world-class/REPL))
 

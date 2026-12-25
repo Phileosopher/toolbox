@@ -19,7 +19,11 @@ Deepfake offensive toolkit:
 Fake ID generator:  
 [DataFake's Identity Generator](https://datafakegenerator.com/generador.php),
 [Fake Name Generator](https://namefake.com/),
-[FAke Person Generator](https://fakepersongenerator.com/)
+[Fake Person Generator](https://fakepersongenerator.com/),
+[Just Delete Me's Fake Identity Generator☁](https://backgroundchecks.org/justdeleteme/fake-identity-generator/)
+
+Fake address generator:  
+[Fake Address Generator](https://www.fakeaddressgenerator.com/)
 
 ## Learning
 

@@ -7,8 +7,11 @@ Job roles that tend to marry:
 ## Long-term planning
 
 Jobs data:  
-[U.S. Bureau of Labor Statistics](https://www.bls.gov/),
-[Will Robots Take My Job?☁](https://www.replacedbyrobot.info/)
+[U.S. Bureau of Labor Statistics](https://www.bls.gov/)
+
+Automation risks:  
+[Will Robots Take My Job?](https://www.replacedbyrobot.info/),
+[Will Robots Take My Job?](https://willrobotstakemyjob.com/)
 
 Tech jobs:  
 [Cyberseek](https://www.cyberseek.org/),

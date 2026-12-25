@@ -40,6 +40,9 @@ Checklist:
 [Front-End Checklist☁](https://frontendchecklist.io/) ([GitHub](https://github.com/thedaviddias/Front-End-Checklist)),
 [Front-End-Design-Checklist](https://github.com/thedaviddias/Front-End-Design-Checklist),
 
+Minimalist design:  
+[Material Design Resources](https://ypereirareis.github.io/material-design-resources/) ([GitHub](https://github.com/ypereirareis/material-design-resources))
+
 ## Inspiration
 
 Front-end web design samples:  

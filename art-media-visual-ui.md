@@ -1,6 +1,8 @@
 
 # Tools for acquiring lots of software UX/design information/components💩
 
+[design-resources](https://github.com/reinaldosimoes/design-resources)
+
 ## Front-End Frameworks
 
 Beginner-friendly:  
@@ -152,7 +154,7 @@ Mass transit sign typeface:
 
 Minimalism:  
 [GDCSS](https://gdcss.netlify.app/) ([GitHub](https://github.com/hawkz/gdcss/)),
-[Material Design](https://material.io/design),
+[Material Design](https://material.io/design)
 
 Futuristic sci-fi:  
 [Arwes](https://arwes.dev/),

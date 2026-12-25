@@ -5,7 +5,7 @@ NOTE: more at [navigation](logistics-navigation.md), [social networks](cs-networ
 
 [OSINT INCEPTION](https://start.me/p/Pwy0X4/osint-inception)
 
-OSINT people/organization searches:  
+People/organization searches:  
 [A.R.P. Syndicate's OSINT Resources](https://asm.arpsyndicate.io/intelligence.html),
 [AsINT_Collection](https://start.me/p/b5Aow7/asint_collection)
 [awesome-osint](https://github.com/jivoi/awesome-osint),
@@ -16,6 +16,9 @@ OSINT people/organization searches:
 [#OSINT Research](https://start.me/p/rxekAP/osint-research),
 [OSINT Resource Tools](https://start.me/p/ELkYYQ/osint-resource-tools)
 [OSINT Tools and Resources](https://start.me/p/gy1BgY/osint-tools-and-resources)
+
+Background checks:  
+[Background Checks.org](https://backgroundchecks.org/)
 
 Verification:  
 [Verification Toolset](https://start.me/p/ZGAzN7/verification-toolset)

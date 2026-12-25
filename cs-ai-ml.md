@@ -17,6 +17,15 @@ Deep learning - music-focused:
 
 ## Learning
 
+Piles of everything💩:  
+[awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence),
+[Data-Science-and-Machine-Learning-Resources](https://github.com/nishitpatel01/Data-Science-and-Machine-Learning-Resources),
+[Machine Learning Engineering Open Book](https://github.com/stas00/ml-engineering),
+[Machine-Learning-Resources](https://github.com/prodillo/Machine-Learning-Resources)
+
+LLMs💩:  
+[Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM#tutorials-about-llm)
+
 Video tutorials:  
 [Welch Labs](https://www.youtube.com/channel/UConVfxXodg78Tzh5nNu85Ew)
 

@@ -1,7 +1,9 @@
 
 # Tools for general information security
 
-[All-In-One-CyberSecurity-Resources💩](https://github.com/vatsalgupta67/All-In-One-CyberSecurity-Resources)
+Piles of everything💩:  
+[All-In-One-CyberSecurity-Resources](https://github.com/vatsalgupta67/All-In-One-CyberSecurity-Resources),
+[awesome-ml-for-cybersecurity🎰](https://github.com/jivoi/awesome-ml-for-cybersecurity)
 
 Shut down when unplugging USB device:  
 [usbkill🐧](https://github.com/hephaest0s/usbkill)
@@ -93,5 +95,6 @@ News - hacks and exploits:
 Communities and industry alliances:  
 [CyberRisk Alliance](https://www.cyberriskalliance.com/)
 
-Blogs:  
-[Cybrary Blog](https://www.cybrary.it/blog)
+Security blogs:  
+[Cybrary Blog](https://www.cybrary.it/blog),
+[Kitploit](https://kitploit.com/)

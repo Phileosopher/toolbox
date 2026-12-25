@@ -98,7 +98,8 @@ MVNO parent networks:
 
 Affordable, decent-coverage MVNO$:  
 [Mint Mobile](https://www.mintmobile.com/),
-[US Mobile](https://www.usmobile.com/)
+[US Mobile](https://www.usmobile.com/),
+[TextNow](https://www.textnow.com/)
 
 Privacy-focused MVNO$:  
 [Brax sim unlisted](https://braxsim.brax.me/)

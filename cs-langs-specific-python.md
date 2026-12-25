@@ -1,8 +1,11 @@
 
 # Tools for the Python programming language🐍
 
-Package manager:  
+Package manager - Python-specific:  
 [pip](https://pypi.org/project/pip/)
+
+Package manager - user-based:  
+[conda](https://anaconda.org/)
 
 Python-tailored IDE:  
 [PyCharm$](https://www.jetbrains.com/pycharm/),
@@ -25,6 +28,9 @@ Guides and tutorials:
 
 Coding challenges:  
 [The Python Challenge](https://www.pythonchallenge.com/)
+
+Style guide documentation:  
+[Flake8 Rules](https://www.flake8rules.com/)
 
 ## Planning
 
@@ -61,6 +67,9 @@ Tkinter themes:
 ## Testing/debugging
 
 [Ruff](https://docs.astral.sh/ruff/)
+
+Style guide:  
+[flake8](https://flake8.pycqa.org/)
 
 ## Compiling
 
